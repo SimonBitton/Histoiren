@@ -1,1820 +1,2288 @@
 {
-  "date": "2026-12-17",
-  "lastUpdate": "2026-12-17T09:41:34.087Z",
+  "date": "2026-12-18",
+  "lastUpdate": "2026-12-18T09:28:41.185Z",
   "source": "Wikipédia en français",
-  "sourceUrl": "https://fr.wikipedia.org/wiki/17_décembre",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/18_décembre",
   "events": [
     {
-      "year": 546,
-      "description": "prise de Rome par Totila, roi des Ostrogoths, au cours de la guerre des Goths (535-553).",
-      "source": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rome_(545-546)",
+      "year": 1118,
+      "description": "prise de Saragosse par le roi Alphonse Ier d'Aragon.",
+      "source": "https://fr.wikipedia.org/wiki/Saragosse",
       "highlighted": false
     },
     {
-      "year": 1498,
-      "description": "annulation du mariage du roi de France Louis XII et de Jeanne de France, pour permettre au premier d'épouser ensuite la duchesse Anne de Bretagne, reine de France veuve de son prédécesseur Charles VIII, en maintenant ainsi le duché dans le giron du royaume.",
-      "source": "https://fr.wikipedia.org/wiki/Louis_XII",
+      "year": 1271,
+      "description": "Khubilai Khan rebaptise son empire \"Yuan\", et consacre la naissance de la dynastie impériale des Yuan.",
+      "source": "https://fr.wikipedia.org/wiki/Kubilai_Khan",
       "highlighted": false
     },
     {
-      "year": 1531,
-      "description": "le pape Clément VII crée l'Inquisition portugaise.",
-      "source": "https://fr.wikipedia.org/wiki/Pape",
+      "year": 1378,
+      "description": "le roi Charles V de France dénonce la forfaiture du duc Jean IV de Bretagne, et ordonne la confiscation de son duché.",
+      "source": "https://fr.wikipedia.org/wiki/Charles_V_le_Sage",
       "highlighted": false
     },
     {
       "year": 1582,
-      "description": "l'année n'a pas en France de 17 décembre. Du fait de l'adoption du calendrier grégorien par ce pays, le lendemain du dimanche 9 décembre aura été le lundi 20 décembre directement.",
+      "description": "l'année n'a pas en France de 18 décembre. Du fait de l'adoption du calendrier grégorien par ce pays, le lendemain du dimanche 9 décembre aura été le lundi 20 décembre directement.",
       "source": "https://fr.wikipedia.org/wiki/France",
       "highlighted": false
     },
     {
       "year": 1582,
-      "description": "sur décision du Pape Grégoire XIII, transposée en droit \"national\", l'année n'a pas en France de 17 décembre. Du fait de l'adoption du calendrier grégorien par ce pays, le lendemain du dimanche 9 décembre aura été le lundi 20 décembre directement.",
+      "description": "Ordination de Laurent de Brindes, capucin, futur Docteur de l'Église,",
+      "source": "https://fr.wikipedia.org/wiki/Laurent_de_Brindes",
+      "highlighted": false
+    },
+    {
+      "year": 1582,
+      "description": "ordination presbytérale de Laurent de Brindes, capucin, futur Docteur de l'Église,",
+      "source": "https://fr.wikipedia.org/wiki/Laurent_de_Brindes",
+      "highlighted": false
+    },
+    {
+      "year": 1582,
+      "description": "sur décision du Pape Grégoire XIII, transposée en droit \"national\", l'année n'a pas en France de 18 décembre. Du fait de l'adoption du calendrier grégorien par ce pays, le lendemain du dimanche 9 décembre aura été le lundi 20 décembre directement.",
       "source": "https://fr.wikipedia.org/wiki/Gr%C3%A9goire_XIII",
       "highlighted": false
     },
     {
-      "year": 1583,
-      "description": "fin du siège de Godesberg, pendant la Guerre de Cologne.",
-      "source": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Godesberg",
+      "year": 1593,
+      "description": "Ordination de François de Sales, futur fondateur de la Visitation et Docteur de l'Église, promoteur de la Non-violence,",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_Sales",
       "highlighted": false
     },
     {
-      "year": 1586,
-      "description": "Go-Yōzei devient empereur du Japon.",
-      "source": "https://fr.wikipedia.org/wiki/Go-Y%C5%8Dzei",
+      "year": 1593,
+      "description": "ordination presbytérale de François de Sales, futur évêque de Genève (puis saint et docteur de l'Église catholique), promoteur de la Non-violence.",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_Sales",
       "highlighted": false
     },
     {
-      "year": 1600,
-      "description": "mariage à Lyon de Henri IV et de Marie de Médicis (ou 16 décembre ?).",
-      "source": "https://fr.wikipedia.org/wiki/Lyon",
+      "year": 1776,
+      "description": "ratification de la première Constitution de la Caroline du Nord, futur État fédéré des actuels États-Unis d'Amérique.",
+      "source": "https://fr.wikipedia.org/wiki/Caroline_du_Nord",
       "highlighted": false
     },
     {
-      "year": 1718,
-      "description": "la Grande-Bretagne déclare la guerre à l'Espagne.",
-      "source": "https://fr.wikipedia.org/wiki/Grande-Bretagne",
+      "year": 1779,
+      "description": "Ordination de Charles-Maurice de Talleyrand-Périgord ;",
+      "source": "https://fr.wikipedia.org/wiki/Ordination",
       "highlighted": false
     },
     {
-      "year": 1790,
-      "description": "découverte fortuite de la Pierre du Soleil.",
-      "source": "https://fr.wikipedia.org/wiki/Pierre_du_Soleil",
-      "highlighted": false
-    },
-    {
-      "year": 1819,
-      "description": "Carlo Brioschi fait la première observation astronomique depuis le nouvel Observatoire de Naples, à Capodimonte.",
-      "source": "https://fr.wikipedia.org/wiki/Observatoire_astronomique_de_Capodimonte",
-      "highlighted": false
-    },
-    {
-      "year": 1819,
-      "description": "la Grande Colombie est formée par Simón Bolívar.",
-      "source": "https://fr.wikipedia.org/wiki/Grande_Colombie",
-      "highlighted": false
-    },
-    {
-      "year": 1861,
-      "description": "bataille de Rowlett's Station, pendant la guerre de Sécession américaine.",
-      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Rowlett's_Station",
-      "highlighted": false
-    },
-    {
-      "year": 1862,
-      "description": "Ulysses S. Grant signe l'Ordre général n° 11 exigeant l'expulsion des Juifs des territoires sous son contrôle.",
-      "source": "https://fr.wikipedia.org/wiki/Ulysses_S._Grant",
-      "highlighted": false
-    },
-    {
-      "year": 1864,
-      "description": "première de la Belle Hélène, de Jacques Offenbach.",
-      "source": "https://fr.wikipedia.org/wiki/La_Belle_H%C3%A9l%C3%A8ne",
-      "highlighted": false
-    },
-    {
-      "year": 1865,
-      "description": "en Belgique, Léopold II succède à son père Léopold Ier comme roi, le lendemain de l'anniversaire de naissance de celui-ci et une semaine après son décès, et il mourra un 17 décembre également, 44 ans plus tard ci-après.",
-      "source": "https://fr.wikipedia.org/wiki/Belgique",
-      "highlighted": false
-    },
-    {
-      "year": 1885,
-      "description": "la reine de Madagascar Ranavalona III signe un traité d'alliance avec la France.",
-      "source": "https://fr.wikipedia.org/wiki/Histoire_de_Madagascar",
-      "highlighted": false
-    },
-    {
-      "year": 1903,
-      "description": "Orville et Wilbur Wright effectuent le premier vol motorisé à bord du Wright Flyer.",
-      "source": "https://fr.wikipedia.org/wiki/Orville_et_Wilbur_Wright",
-      "highlighted": false
-    },
-    {
-      "year": 1907,
-      "description": "avec le soutien britannique, une monarchie héréditaire, la dynastie Wangchuck, est instaurée au Bhoutan.",
-      "source": "https://fr.wikipedia.org/wiki/Dynastie_Wangchuck",
-      "highlighted": false
-    },
-    {
-      "year": 1916,
-      "description": "assassinat de Raspoutine, par le prince Félix Ioussoupov et quatre complices.",
-      "source": "https://fr.wikipedia.org/wiki/Assassinat_de_Raspoutine",
-      "highlighted": false
-    },
-    {
-      "year": 1917,
-      "description": "proclamation de la république soviétique provisoire de Nargen par 82 marins dont Stepan Petrichenko, ukrainien anarchiste.",
-      "source": "https://fr.wikipedia.org/wiki/Naissaar",
-      "highlighted": false
-    },
-    {
-      "year": 1926,
-      "description": "coup d'État en Lituanie.",
-      "source": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1926_en_Lituanie",
-      "highlighted": false
-    },
-    {
-      "year": 1935,
-      "description": "premier vol du Douglas DC-3.",
-      "source": "https://fr.wikipedia.org/wiki/Douglas_DC-3",
-      "highlighted": false
-    },
-    {
-      "year": 1938,
-      "description": "le phénomène de la fission nucléaire est découvert, par Otto Hahn et son jeune assistant Fritz Strassmann. Cela sera considéré comme l'acte de naissance de l'énergie nucléaire.",
-      "source": "https://fr.wikipedia.org/wiki/Fission_nucl%C3%A9aire",
-      "highlighted": false
-    },
-    {
-      "year": 1946,
-      "description": "Paul Douchy, prévisionniste de la Météorologie nationale, présente le premier bulletin météo de la télévision française.",
-      "source": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9o-France",
-      "highlighted": false
-    },
-    {
-      "year": 1947,
-      "description": "premier vol du Boeing B-47 Stratojet.",
-      "source": "https://fr.wikipedia.org/wiki/Boeing_B-47_Stratojet",
-      "highlighted": false
-    },
-    {
-      "year": 1957,
-      "description": "premier essai du missile Atlas.",
-      "source": "https://fr.wikipedia.org/wiki/SM-65_Atlas",
-      "highlighted": false
-    },
-    {
-      "year": 1970,
-      "description": "l'armée tire sur les manifestants, à Gdynia, pendant les émeutes de la Baltique.",
-      "source": "https://fr.wikipedia.org/wiki/Gdynia",
-      "highlighted": false
-    },
-    {
-      "year": 1980,
-      "description": "sortie en France du premier film intitulé \"La Boum\" révélant l'actrice Sophie Marceau.",
-      "highlighted": false
-    },
-    {
-      "year": 1981,
-      "description": "signature du pacte de création de la Confédération de Sénégambie.",
-      "source": "https://fr.wikipedia.org/wiki/Conf%C3%A9d%C3%A9ration_de_S%C3%A9n%C3%A9gambie",
-      "highlighted": false
-    },
-    {
-      "year": 1983,
-      "description": "attaque à la bombe du magasin Harrods, à Londres ;",
-      "source": "https://fr.wikipedia.org/wiki/Attaque_%C3%A0_la_bombe_du_magasin_Harrods",
-      "highlighted": false
-    },
-    {
-      "year": 1983,
-      "description": "un incendie dans la discothèque Alcalá 20, à Madrid, cause 81 morts.",
-      "source": "https://fr.wikipedia.org/wiki/Incendie_de_la_discoth%C3%A8que_Alcal%C3%A1_20",
-      "highlighted": false
-    },
-    {
-      "year": 1989,
-      "description": "Fernando Collor de Mello est élu président de la république fédérative du Brésil, au terme des premières élections démocratiques organisées dans le pays depuis 29 ans.",
-      "source": "https://fr.wikipedia.org/wiki/Fernando_Collor",
-      "highlighted": false
-    },
-    {
-      "year": 1989,
-      "description": "première diffusion des Simpson, sur la Fox.",
-      "source": "https://fr.wikipedia.org/wiki/Les_Simpson",
-      "highlighted": false
-    },
-    {
-      "year": 1996,
-      "description": "à Lima, au Pérou, le commando révolutionnaire Tupac Amaru prend quatre cents personnes en otages, à l'ambassade du Japon.",
-      "source": "https://fr.wikipedia.org/wiki/Lima",
-      "highlighted": false
-    },
-    {
-      "year": 1998,
-      "description": "en Islande, le Parlement adopte une loi permettant le recueil de données médicales et génétiques de la population par des compagnies privées.",
-      "source": "https://fr.wikipedia.org/wiki/Islande",
-      "highlighted": false
-    },
-    {
-      "year": 1999,
-      "description": "résolution no 1284, du Conseil de sécurité des Nations unies, sur la situation entre Irak et Koweït, avec une modification des sanctions contre l'Irak, pour autoriser nourriture et médicaments.",
-      "source": "https://fr.wikipedia.org/wiki/R%C3%A9solution_1284_du_Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies",
-      "highlighted": false
-    },
-    {
-      "year": 2002,
-      "description": "accord de paix en république démocratique du Congo, fin de la deuxième guerre du Congo.",
-      "source": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_du_Congo",
-      "highlighted": false
-    },
-    {
-      "year": 2010,
-      "description": "suicide par immolation du jeune marchand ambulant Mohamed Bouazizi (qui en mourra le 4 janvier suivant), déclenchant la révolution de jasmin tunisienne puis d'autres soulèvements dans plusieurs États arabophones.",
-      "source": "https://fr.wikipedia.org/wiki/Suicide",
-      "highlighted": false
-    },
-    {
-      "year": 2014,
-      "description": "1er tour des élections présidentielles grecques.",
-      "source": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_grecque_de_2014-2015",
-      "highlighted": false
-    },
-    {
-      "year": 2014,
-      "description": "Annonce d'un rapprochement américano-cubain.",
-      "source": "https://fr.wikipedia.org/wiki/Relations_entre_Cuba_et_les_%C3%89tats-Unis",
-      "highlighted": false
-    },
-    {
-      "year": 2015,
-      "description": "Vivendi annonce l'acquisition majoritaire du capital de Radionomy, acteur majeur de la radio numérique dans le monde.",
-      "source": "https://fr.wikipedia.org/wiki/Vivendi",
-      "highlighted": false
-    },
-    {
-      "year": 2016,
-      "description": "en Turquie, attentat visant des militaires à Kayseri (14 morts et 55 blessés).",
-      "source": "https://fr.wikipedia.org/wiki/Turquie",
-      "highlighted": false
-    },
-    {
-      "year": 2017,
-      "description": "au Chili, Sebastián Piñera est élu président de la République.",
-      "source": "https://fr.wikipedia.org/wiki/Chili",
-      "highlighted": false
-    },
-    {
-      "year": 2017,
-      "description": "au Pakistan, attentat visant une église méthodiste de Quetta (9 morts et 57 blessés).",
-      "source": "https://fr.wikipedia.org/wiki/Pakistan",
-      "highlighted": false
-    },
-    {
-      "year": 2018,
-      "description": "au Maroc, les corps décapités de deux femmes scandinaves, d'une vingtaine d'années chacune, sont retrouvés, dans les contreforts du mont Toukbal, près du village d'Imlil. Il sera rapidement établi que ces dernières auront été violées puis tuées par des individus ayant prêté allégeance à Daesh quelques jours plus tôt.",
-      "source": "https://fr.wikipedia.org/wiki/Maroc",
-      "highlighted": false
-    },
-    {
-      "year": 2022,
-      "description": "au Chili, un référendum a lieu afin de proposer à la population du pays une nouvelle Constitution, à l'issue des travaux de l'Assemblée constituante élue en mai 2023. Comme attendu, le projet de nouvelle Constitution est rejeté par les électeurs",
-      "source": "https://fr.wikipedia.org/wiki/Chili",
-      "highlighted": false
-    },
-    {
-      "year": 2022,
-      "description": "au Tchad un référendum a lieu afin de permettre à la population du pays de se prononcer sur l'adoption d'une nouvelle Constitution devant remplacer celle de 2018.",
-      "source": "https://fr.wikipedia.org/wiki/Tchad",
-      "highlighted": false
-    },
-    {
-      "year": 2022,
-      "description": "en Serbie, les élections législatives serbes de 2023 ont lieu afin de renouveler les 250 sièges de l'Assemblée nationale de la Serbie. Des élections provinciales en Voïvodine et des élections municipales se tiennent le même jour. Elles sont remportées par la coalition gouvernementale sortante, à l'issue d'un scrutin entaché selon les observateurs et l'opposition de fraude électorale.",
-      "source": "https://fr.wikipedia.org/wiki/Serbie",
-      "highlighted": false
-    },
-    {
-      "year": 2022,
-      "description": "en Tunisie, les élections législatives ont lieu, les premières sous la Constitution de 2022.",
-      "source": "https://fr.wikipedia.org/wiki/Tunisie",
-      "highlighted": false
-    },
-    {
-      "year": 2024,
-      "description": "au Danemark, la justice rejette la demande japonaise d'extradition du militant écologiste canadien Paul Watson, détenu au Groenland depuis le 21 juillet, et le libère.",
-      "source": "https://fr.wikipedia.org/wiki/Danemark",
-      "highlighted": false
-    },
-    {
-      "year": 2024,
-      "description": "au Vanuatu, un séisme de magnitude 7,3 frappe Port-Vila et fait au moins 15 morts.",
-      "source": "https://fr.wikipedia.org/wiki/Vanuatu",
-      "highlighted": false
-    }
-  ],
-  "births": [
-    {
-      "year": 1267,
-      "description": "Go-Uda (後宇多天皇), empereur du Japon, de 1274 à 1287 († 16 juillet 1324).",
-      "source": "https://fr.wikipedia.org/wiki/Go-Uda",
-      "highlighted": false
-    },
-    {
-      "year": 1554,
-      "description": "Ernest de Bavière, homme religieux et politique du Saint-Empire romain germanique († 17 février 1612).",
-      "source": "https://fr.wikipedia.org/wiki/Ernest_de_Bavi%C3%A8re_(1554-1612)",
-      "highlighted": false
-    },
-    {
-      "year": 1706,
-      "description": "Émilie du Châtelet, mathématicienne et physicienne française († 10 septembre 1749).",
-      "source": "https://fr.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet",
-      "highlighted": false
-    },
-    {
-      "year": 1734,
-      "description": "Marie Ire, reine de Portugal, de 1777 à 1816 († 20 mars 1816).",
-      "source": "https://fr.wikipedia.org/wiki/Marie_Ire_(reine_de_Portugal)",
-      "highlighted": false
-    },
-    {
-      "year": 1749,
-      "description": "Domenico Cimarosa, compositeur italien († 11 janvier 1801).",
-      "source": "https://fr.wikipedia.org/wiki/Domenico_Cimarosa",
-      "highlighted": false
-    },
-    {
-      "year": 1773,
-      "description": "Sylvain Charles Valée, militaire français († 16 août 1846).",
-      "source": "https://fr.wikipedia.org/wiki/Sylvain_Charles_Val%C3%A9e",
-      "highlighted": false
-    },
-    {
-      "year": 1778,
-      "description": "Humphry Davy, chimiste et physicien britannique († 29 mai 1829).",
-      "source": "https://fr.wikipedia.org/wiki/Humphry_Davy",
+      "year": 1779,
+      "description": "ordination presbytérale de Charles-Maurice de Talleyrand-Périgord, prélat puis homme politique français.",
+      "source": "https://fr.wikipedia.org/wiki/Charles-Maurice_de_Talleyrand-P%C3%A9rigord",
       "highlighted": false
     },
     {
       "year": 1787,
-      "description": "Jan Evangelista Purkyně, anatomiste tchèque († 28 juillet 1869).",
-      "source": "https://fr.wikipedia.org/wiki/Jan_Evangelista_Purkinje",
+      "description": "le New Jersey ratifie la Constitution États-Unis, et en devient ainsi le troisième État fédéré.",
+      "source": "https://fr.wikipedia.org/wiki/New_Jersey",
       "highlighted": false
     },
     {
-      "year": 1801,
-      "description": "Léon Curmer, éditeur français († 29 janvier 1870).",
-      "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Curmer",
+      "year": 1793,
+      "description": "fin du siège de Toulon. Le capitaine Napoléon Bonaparte est nommé général de brigade.",
+      "source": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Toulon_(1793)",
       "highlighted": false
     },
     {
-      "year": 1805,
-      "description": "Charles François Xavier d'Autemarre d'Erville, général français († 18 février 1891).",
-      "source": "https://fr.wikipedia.org/wiki/Charles_d'Autemarre_d'Erville",
+      "year": 1806,
+      "description": "Napoléon entre dans Varsovie, au cours de sa campagne de Prusse et de Pologne.",
+      "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier",
       "highlighted": false
     },
     {
-      "year": 1807,
-      "description": "John Greenleaf Whittier, poète et abolitionniste américain († 7 septembre 1892).",
-      "source": "https://fr.wikipedia.org/wiki/John_Greenleaf_Whittier",
+      "year": 1823,
+      "description": "fondation de la congrégation des Filles de la charité du Sacré-Cœur de Jésus, par l'abbé Jean-Maurice Catroux.",
+      "source": "https://fr.wikipedia.org/wiki/Filles_de_la_charit%C3%A9_du_Sacr%C3%A9-C%C5%93ur_de_J%C3%A9sus",
       "highlighted": false
     },
     {
-      "year": 1819,
-      "description": "Jean-Baptiste Van Moer, peintre belge († 6 décembre 1884)",
-      "source": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Van_Moer",
+      "year": 1831,
+      "description": "la diète de Pologne reconnaît l’insurrection nationale[pas clair].",
+      "source": "https://fr.wikipedia.org/wiki/Di%C3%A8te_de_la_r%C3%A9publique_de_Pologne",
       "highlighted": false
     },
     {
-      "year": 1830,
-      "description": "Jules de Goncourt, écrivain français († 20 juin 1870).",
-      "source": "https://fr.wikipedia.org/wiki/Jules_de_Goncourt",
-      "highlighted": false
-    },
-    {
-      "year": 1847,
-      "description": "Émile Faguet, écrivain, critique littéraire et académicien français († 7 juin 1916).",
-      "source": "https://fr.wikipedia.org/wiki/%C3%89mile_Faguet",
-      "highlighted": false
-    },
-    {
-      "year": 1853,
-      "description": "Émile Roux, médecin français († 3 novembre 1933).",
-      "source": "https://fr.wikipedia.org/wiki/%C3%89mile_Roux",
-      "highlighted": false
-    },
-    {
-      "year": 1853,
-      "description": "Herbert Beerbohm Tree, acteur britannique († 2 juillet 1917).",
-      "source": "https://fr.wikipedia.org/wiki/Herbert_Beerbohm_Tree",
-      "highlighted": false
-    },
-    {
-      "year": 1859,
-      "description": "Paul Helleu, peintre français († 23 mars 1927).",
-      "source": "https://fr.wikipedia.org/wiki/Paul_C%C3%A9sar_Helleu",
+      "year": 1865,
+      "description": "l'esclavage est aboli, aux États-Unis, par la proclamation du XIIIe amendement de leur Constitution fédérale.",
+      "source": "https://fr.wikipedia.org/wiki/Esclavage_aux_%C3%89tats-Unis",
       "highlighted": false
     },
     {
       "year": 1870,
-      "description": "Benjamin-Octave Roland-Gosselin, ecclésiastique français († 22 mai 1952).",
-      "source": "https://fr.wikipedia.org/wiki/Benjamin-Octave_Roland-Gosselin",
+      "description": "départ de l'abbé Jean-Nicolas Bauzin, curé de Saint-Privat-la-Montagne, pour le nord de l'Europe.",
+      "source": "https://fr.wikipedia.org/wiki/Jean-Nicolas_Bauzin",
       "highlighted": false
     },
     {
-      "year": 1873,
-      "description": "Ford Madox Ford (Ford Hermann Hueffer dit), écrivain britannique († 26 juin 1939).",
-      "source": "https://fr.wikipedia.org/wiki/Ford_Madox_Ford",
-      "highlighted": false
-    },
-    {
-      "year": 1874,
-      "description": "William Lyon Mackenzie King, homme politique canadien Premier ministre du Canada à plusieurs reprises († 22 juillet 1950).",
-      "source": "https://fr.wikipedia.org/wiki/William_Lyon_Mackenzie_King",
-      "highlighted": false
-    },
-    {
-      "year": 1882,
-      "description": "Suzanne Meyer-Zundel, poétesse française († 21 février 1871).",
-      "source": "https://fr.wikipedia.org/wiki/Suzanne_Meyer-Zundel",
-      "highlighted": false
-    },
-    {
-      "year": 1887,
-      "description": "Josef Lada, peintre tchécoslovaque († 14 décembre 1957).",
-      "source": "https://fr.wikipedia.org/wiki/Josef_Lada",
-      "highlighted": false
-    },
-    {
-      "year": 1893,
-      "description": "Blanka Mercère, peintre polonaise († 16 décembre 1937).",
-      "source": "https://fr.wikipedia.org/wiki/Blanka_Merc%C3%A8re",
-      "highlighted": false
-    },
-    {
-      "year": 1893,
-      "description": "Erwin Piscator, réalisateur allemand († 30 mars 1966).",
-      "source": "https://fr.wikipedia.org/wiki/Erwin_Piscator",
-      "highlighted": false
-    },
-    {
-      "year": 1894,
-      "description": "Arthur Fiedler, chef d'orchestre américain († 10 juillet 1979).",
-      "source": "https://fr.wikipedia.org/wiki/Arthur_Fiedler",
-      "highlighted": false
-    },
-    {
-      "year": 1897,
-      "description": "Władysław Broniewski, poète polonais († 10 février 1962).",
-      "source": "https://fr.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Broniewski",
-      "highlighted": false
-    },
-    {
-      "year": 1901,
-      "description": "Robert Coin, sculpteur français († 12 février 1988).",
-      "source": "https://fr.wikipedia.org/wiki/Robert_Coin",
-      "highlighted": false
-    },
-    {
-      "year": 1902,
-      "description": "Emil Walch, skieur alpin autrichien († 14 novembre 1967).",
-      "source": "https://fr.wikipedia.org/wiki/Emil_Walch",
-      "highlighted": false
-    },
-    {
-      "year": 1903,
-      "description": "Erskine Caldwell, écrivain américain († 11 avril 1987).",
-      "source": "https://fr.wikipedia.org/wiki/Erskine_Caldwell",
-      "highlighted": false
-    },
-    {
-      "year": 1904,
-      "description": "Bernard Lonergan, prêtre jésuite, philosophe, économiste et théologien canadien († 26 novembre 1984).",
-      "source": "https://fr.wikipedia.org/wiki/Bernard_Lonergan",
-      "highlighted": false
-    },
-    {
-      "year": 1905,
-      "description": "Iossif Kheifitz (Іосіф Яўхімавіч Хейфіц), scénariste et cinéaste soviétique († 24 avril 1995).",
-      "source": "https://fr.wikipedia.org/wiki/Iossif_Khe%C3%AFfits",
-      "highlighted": false
-    },
-    {
-      "year": 1906,
-      "description": "Maxime Lehmann, footballeur suisse naturalisé français († 24 avril 2009).",
-      "source": "https://fr.wikipedia.org/wiki/Maxime_Lehmann",
+      "year": 1892,
+      "description": "présentation du ballet Casse-Noisette, de Tchaïkovsky, au théâtre Mariinsky de Saint-Pétersbourg, en Russie tsariste.",
+      "source": "https://fr.wikipedia.org/wiki/Casse-Noisette",
       "highlighted": false
     },
     {
       "year": 1907,
-      "description": "Alexander Hammid, réalisateur de documentaire et photographe tchèque († 26 juillet 2004).",
-      "source": "https://fr.wikipedia.org/wiki/Alexander_Hammid",
-      "highlighted": false
-    },
-    {
-      "year": 1908,
-      "description": "Willard Frank Libby, chimiste américain, prix Nobel de chimie en 1960 († 8 septembre 1980).",
-      "source": "https://fr.wikipedia.org/wiki/Willard_Frank_Libby",
-      "highlighted": false
-    },
-    {
-      "year": 1909,
-      "description": "Jan Doat, metteur en scène de théâtre, acteur et réalisateur français († 4 février 1988).",
-      "source": "https://fr.wikipedia.org/wiki/Jan_Doat",
-      "highlighted": false
-    },
-    {
-      "year": 1910,
-      "description": "Melvin « Sy » Oliver, trompettiste de jazz, chef d'orchestre, compositeur et arrangeur américain († 28 mai 1988).",
-      "source": "https://fr.wikipedia.org/wiki/Sy_Oliver",
-      "highlighted": false
-    },
-    {
-      "year": 1912,
-      "description": "Jean Palmero, homme politique français († 15 janvier 1999).",
-      "source": "https://fr.wikipedia.org/wiki/Jean_Palmero",
-      "highlighted": false
-    },
-    {
-      "year": 1913,
-      "description": "Alicia Lourteig, botaniste argentine († 30 juillet 2003).",
-      "source": "https://fr.wikipedia.org/wiki/Alicia_Lourteig",
+      "description": "l'abbé Giaccomo Della Chiesa est consacré évêque. Nommé archevêque de Bologne, il sera ensuite le pape Benoît XV.",
+      "source": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_XV",
       "highlighted": false
     },
     {
       "year": 1914,
-      "description": "Antoine Reboulot, musicien canadien d'origine française († 11 juillet 2002).",
-      "source": "https://fr.wikipedia.org/wiki/Antoine_Reboulot",
-      "highlighted": false
-    },
-    {
-      "year": 1915,
-      "description": "Joan Woodbury, actrice américaine († 22 février 1989).",
-      "source": "https://fr.wikipedia.org/wiki/Joan_Woodbury",
-      "highlighted": false
-    },
-    {
-      "year": 1915,
-      "description": "Robert Alan Dahl, professeur émérite américain de science politique († 5 février 2014).",
-      "source": "https://fr.wikipedia.org/wiki/Robert_Alan_Dahl",
+      "description": "rencontre de trois des rois Scandinaves, à Malmö (Suède), alors que la Première Guerre mondiale vient d'éclater l'été précédent sur le sol européen.",
+      "source": "https://fr.wikipedia.org/wiki/Malm%C3%B6",
       "highlighted": false
     },
     {
       "year": 1916,
-      "description": "Penelope Fitzgerald, écrivaine britannique († 28 avril 2000).",
-      "source": "https://fr.wikipedia.org/wiki/Penelope_Fitzgerald",
+      "description": "fin de la bataille de Verdun, l'une des plus longues et meurtrières de la Première Guerre mondiale.",
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun",
       "highlighted": false
     },
     {
-      "year": 1919,
-      "description": "Julien Roger, compagnon de la Libération († 10 avril 1945).",
-      "source": "https://fr.wikipedia.org/wiki/Julien_Roger",
-      "highlighted": false
-    },
-    {
-      "year": 1919,
-      "description": "Tomáš Špidlík, prélat tchèque († 16 avril 2010).",
-      "source": "https://fr.wikipedia.org/wiki/Tom%C3%A1%C5%A1_%C5%A0pidl%C3%ADk",
-      "highlighted": false
-    },
-    {
-      "year": 1924,
-      "description": "Josiane Somers, résistante française († 31 mai 2010).",
-      "source": "https://fr.wikipedia.org/wiki/Josiane_Somers",
+      "year": 1923,
+      "description": "une convention sur Tanger est signée entre la France, le Royaume-Uni et l'Espagne.",
+      "source": "https://fr.wikipedia.org/wiki/Tanger",
       "highlighted": false
     },
     {
       "year": 1925,
-      "description": "Alphonse Boudard, écrivain français († 14 janvier 2000).",
-      "source": "https://fr.wikipedia.org/wiki/Alphonse_Boudard",
-      "highlighted": false
-    },
-    {
-      "year": 1927,
-      "description": "Richard Long, acteur et réalisateur américain († 21 décembre 1974).",
-      "source": "https://fr.wikipedia.org/wiki/Richard_Long_(acteur)",
-      "highlighted": false
-    },
-    {
-      "year": 1929,
-      "description": "Seiji Arikawa, homme politique japonais du Parti social-démocrate. († 13 mai 2016).",
-      "source": "https://fr.wikipedia.org/wiki/Seiji_Arikawa",
-      "highlighted": false
-    },
-    {
-      "year": 1929,
-      "description": "William Safire, auteur et journaliste américain († 27 septembre 2009).",
-      "source": "https://fr.wikipedia.org/wiki/William_Safire",
-      "highlighted": false
-    },
-    {
-      "year": 1930,
-      "description": "Armin Mueller-Stahl, acteur allemand.",
-      "source": "https://fr.wikipedia.org/wiki/Armin_Mueller-Stahl",
-      "highlighted": false
-    },
-    {
-      "year": 1930,
-      "description": "Robert Charles Joseph Edward Sabatini « Bob » Guccione, patron de presse américain († 20 octobre 2010).",
-      "source": "https://fr.wikipedia.org/wiki/Bob_Guccione",
-      "highlighted": false
-    },
-    {
-      "year": 1931,
-      "description": "Igor Barrère, producteur et réalisateur de télévision français († 24 juin 2001).",
-      "source": "https://fr.wikipedia.org/wiki/Igor_Barr%C3%A8re",
-      "highlighted": false
-    },
-    {
-      "year": 1935,
-      "description": "Calvin Edwin « Cal » Ripken, gérant de baseball américain († 25 mars 1999).",
-      "source": "https://fr.wikipedia.org/wiki/Cal_Ripken%2C_Sr.",
-      "highlighted": false
-    },
-    {
-      "year": 1936,
-      "description": "Jorge Mario Bergoglio, prélat argentin, 266e pape en fonction depuis 2013 sous le nom de François.",
-      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_(pape)",
-      "highlighted": false
-    },
-    {
-      "year": 1936,
-      "description": "Thomas Benjamin « Tommy » Banks, musicien et homme politique canadien († 25 janvier 2018).",
-      "source": "https://fr.wikipedia.org/wiki/Tommy_Banks_(homme_politique)",
-      "highlighted": false
-    },
-    {
-      "year": 1936,
-      "description": "Tommy Steele (Thomas Hicks dit), chanteur et acteur britannique.",
-      "source": "https://fr.wikipedia.org/wiki/Tommy_Steele",
-      "highlighted": false
-    },
-    {
-      "year": 1937,
-      "description": "Anne Segalen, musicienne et co-parolière française de chansons de J. Dutronc avec son ancien mari J. Lanzmann. († 29 juin 2023).",
-      "source": "https://fr.wikipedia.org/wiki/Anne_Segalen",
-      "highlighted": false
-    },
-    {
-      "year": 1938,
-      "description": "Gilles Tremblay, hockeyeur professionnel et analyste québécois († 26 novembre 2014).",
-      "source": "https://fr.wikipedia.org/wiki/Gilles_Tremblay_(hockey_sur_glace)",
-      "highlighted": false
-    },
-    {
-      "year": 1938,
-      "description": "Jean-Claude Drouot, acteur belge.",
-      "source": "https://fr.wikipedia.org/wiki/Jean-Claude_Drouot",
-      "highlighted": false
-    },
-    {
-      "year": 1938,
-      "description": "Peter Snell, athlète néo-zélandais, spécialiste du demi-fond († 12 décembre 2019).",
-      "source": "https://fr.wikipedia.org/wiki/Peter_Snell",
-      "highlighted": false
-    },
-    {
-      "year": 1939,
-      "description": "Eddie Kendricks (Edward James Kendrick dit), chanteur américain du groupe The Temptations († 5 octobre 1992).",
-      "source": "https://fr.wikipedia.org/wiki/Eddie_Kendricks",
-      "highlighted": false
-    },
-    {
-      "year": 1940,
-      "description": "Anna Prucnal, actrice et chanteuse française.",
-      "source": "https://fr.wikipedia.org/wiki/Anna_Prucnal",
-      "highlighted": false
-    },
-    {
-      "year": 1940,
-      "description": "Édika (Édouard Karali dit), auteur français de bandes dessinées († 16 décembre 2025).",
-      "source": "https://fr.wikipedia.org/wiki/%C3%89dika",
-      "highlighted": false
-    },
-    {
-      "year": 1941,
-      "description": "André Lacrampe, prélat français († 15 mai 2015).",
-      "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Lacrampe",
-      "highlighted": false
-    },
-    {
-      "year": 1942,
-      "description": "Paul Butterfield, musicien américain († 4 mai 1987).",
-      "source": "https://fr.wikipedia.org/wiki/Paul_Butterfield",
-      "highlighted": false
-    },
-    {
-      "year": 1943,
-      "description": "Ferenc Bene, footballeur hongrois († 27 février 2006).",
-      "source": "https://fr.wikipedia.org/wiki/Ferenc_Bene",
-      "highlighted": false
-    },
-    {
-      "year": 1943,
-      "description": "Ronald « Ron » Geesin, compositeur britannique.",
-      "source": "https://fr.wikipedia.org/wiki/Ron_Geesin",
+      "description": "lors du XIVe Congrès du PCUS, Staline fait triompher la thèse du « socialisme dans un seul pays », sur celle de la révolution mondiale défendue par Léon Trotski.",
+      "source": "https://fr.wikipedia.org/wiki/Parti_communiste_de_l'Union_sovi%C3%A9tique",
       "highlighted": false
     },
     {
       "year": 1944,
-      "description": "Bernard Hill, acteur britannique.",
-      "source": "https://fr.wikipedia.org/wiki/Bernard_Hill",
-      "highlighted": false
-    },
-    {
-      "year": 1944,
-      "description": "Jack Laurence Chalker, écrivain canadien († 11 février 2005).",
-      "source": "https://fr.wikipedia.org/wiki/Jack_L._Chalker",
+      "description": "à Paris, premier numéro du journal Le Monde.",
+      "source": "https://fr.wikipedia.org/wiki/Le_Monde",
       "highlighted": false
     },
     {
       "year": 1945,
-      "description": "Earnest Lee « Ernie » Hudson, acteur américain.",
-      "source": "https://fr.wikipedia.org/wiki/Ernie_Hudson",
-      "highlighted": false
-    },
-    {
-      "year": 1945,
-      "description": "Jean-Pierre Cattenoz, prélat français, archevêque émérite d'Avignon depuis 2021.",
-      "source": "https://fr.wikipedia.org/wiki/Jean-Pierre_Cattenoz",
-      "highlighted": false
-    },
-    {
-      "year": 1945,
-      "description": "Joan Castejón, dessinateur, peintre, sculpteur et graveur espagnol.",
-      "source": "https://fr.wikipedia.org/wiki/Joan_Castej%C3%B3n",
-      "highlighted": false
-    },
-    {
-      "year": 1946,
-      "description": "Eugene Levy, acteur canadien.",
-      "source": "https://fr.wikipedia.org/wiki/Eugene_Levy",
-      "highlighted": false
-    },
-    {
-      "year": 1949,
-      "description": "Paul Rodgers, chanteur britannique du groupe Free.",
-      "source": "https://fr.wikipedia.org/wiki/Paul_Rodgers",
-      "highlighted": false
-    },
-    {
-      "year": 1951,
-      "description": "Curro Rivera (Francisco Rivera Agüero dit), matador mexicain († 23 janvier 2001).",
-      "source": "https://fr.wikipedia.org/wiki/Curro_Rivera",
-      "highlighted": false
-    },
-    {
-      "year": 1951,
-      "description": "Kenneth Ken » Hitchcock, entraîneur de hockey sur glace canadien.",
-      "source": "https://fr.wikipedia.org/wiki/Kenneth_Hitchcock",
-      "highlighted": false
-    },
-    {
-      "year": 1951,
-      "description": "Tatyana Kazankina, athlète soviétique triple championne olympique en demi-fond.",
-      "source": "https://fr.wikipedia.org/wiki/Tatyana_Kazankina",
-      "highlighted": false
-    },
-    {
-      "year": 1953,
-      "description": "William James « Bill » Pullman, acteur américain.",
-      "source": "https://fr.wikipedia.org/wiki/Bill_Pullman",
-      "highlighted": false
-    },
-    {
-      "year": 1955,
-      "description": "Moustapha Abou al-Yazid, activiste égyptien d'Al-Qaïda († 21 mai 2010).",
-      "source": "https://fr.wikipedia.org/wiki/Moustapha_Abou_al-Yazid",
-      "highlighted": false
-    },
-    {
-      "year": 1955,
-      "description": "Nathalie Gascon, actrice québécoise.",
-      "source": "https://fr.wikipedia.org/wiki/Nathalie_Gascon",
+      "description": "l'Uruguay est admis à l'ONU.",
+      "source": "https://fr.wikipedia.org/wiki/Uruguay",
       "highlighted": false
     },
     {
       "year": 1956,
-      "description": "Peter Farrelly, réalisateur, scénariste, producteur et romancier américain.",
-      "source": "https://fr.wikipedia.org/wiki/Peter_Farrelly",
-      "highlighted": false
-    },
-    {
-      "year": 1956,
-      "description": "Philippe Laurent, compositeur et musicien français.",
-      "source": "https://fr.wikipedia.org/wiki/Philippe_Laurent_(musicien)",
+      "description": "le Japon est admis à l'ONU.",
+      "source": "https://fr.wikipedia.org/wiki/Japon",
       "highlighted": false
     },
     {
       "year": 1958,
-      "description": "Michael Edwards « Mike » Mills, musicien américain, bassiste du groupe R.E.M..",
-      "source": "https://fr.wikipedia.org/wiki/Mike_Mills",
-      "highlighted": false
-    },
-    {
-      "year": 1959,
-      "description": "Albert King, basketteur américain.",
-      "source": "https://fr.wikipedia.org/wiki/Albert_King_(basket-ball)",
-      "highlighted": false
-    },
-    {
-      "year": 1959,
-      "description": "Lionel Chamoulaud, journaliste sportif français.",
-      "source": "https://fr.wikipedia.org/wiki/Lionel_Chamoulaud",
-      "highlighted": false
-    },
-    {
-      "year": 1960,
-      "description": "Marin Raïkov (Марин Райков Николов), homme politique bulgare Premier ministre en 2013.",
-      "source": "https://fr.wikipedia.org/wiki/Marin_Ra%C3%AFkov",
-      "highlighted": false
-    },
-    {
-      "year": 1962,
-      "description": "André-Philippe Gagnon, imitateur et humoriste québécois.",
-      "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9-Philippe_Gagnon",
-      "highlighted": false
-    },
-    {
-      "year": 1963,
-      "description": "Jón Kalman Stefánsson, écrivain islandais.",
-      "source": "https://fr.wikipedia.org/wiki/J%C3%B3n_Kalman_Stef%C3%A1nsson",
-      "highlighted": false
-    },
-    {
-      "year": 1963,
-      "description": "Natacha Muller, doubleuse française.",
-      "source": "https://fr.wikipedia.org/wiki/Natacha_Muller",
-      "highlighted": false
-    },
-    {
-      "year": 1965,
-      "description": "Craig Berube, hockeyeur professionnel canadien.",
-      "source": "https://fr.wikipedia.org/wiki/Craig_Berube",
-      "highlighted": false
-    },
-    {
-      "year": 1965,
-      "description": "Jasna Šekarić, tireuse sportive serbe championne olympique.",
-      "source": "https://fr.wikipedia.org/wiki/Jasna_%C5%A0ekari%C4%87",
-      "highlighted": false
-    },
-    {
-      "year": 1966,
-      "description": "Guillaume Briat, acteur français.",
-      "source": "https://fr.wikipedia.org/wiki/Guillaume_Briat",
-      "highlighted": false
-    },
-    {
-      "year": 1966,
-      "description": "Kristiina Ojuland, femme politique estonienne.",
-      "source": "https://fr.wikipedia.org/wiki/Kristiina_Ojuland",
-      "highlighted": false
-    },
-    {
-      "year": 1966,
-      "description": "Valeriy Lyukin, gymnaste kazakh double champion olympique.",
-      "source": "https://fr.wikipedia.org/wiki/Valeriy_Lyukin",
-      "highlighted": false
-    },
-    {
-      "year": 1967,
-      "description": "Gigi D'Agostino (Luigino Celestino di Agostino dit), musicien et disc-jockey italien.",
-      "source": "https://fr.wikipedia.org/wiki/Gigi_D'Agostino",
-      "highlighted": false
-    },
-    {
-      "year": 1967,
-      "description": "Vincent Damphousse, hockeyeur professionnel québécois.",
-      "source": "https://fr.wikipedia.org/wiki/Vincent_Damphousse",
-      "highlighted": false
-    },
-    {
-      "year": 1968,
-      "description": "Paul Tracy, pilote automobile canadien.",
-      "source": "https://fr.wikipedia.org/wiki/Paul_Tracy",
-      "highlighted": false
-    },
-    {
-      "year": 1969,
-      "description": "Laurie Holden, actrice, productrice et militante américano-canadienne des droits de l'homme.",
-      "source": "https://fr.wikipedia.org/wiki/Laurie_Holden",
+      "description": "lancement du premier satellite de télécommunications, nommé SCORE, par le lanceur spatial américain Atlas.",
+      "source": "https://fr.wikipedia.org/wiki/Satellite_de_t%C3%A9l%C3%A9communications",
       "highlighted": false
     },
     {
       "year": 1970,
-      "description": "Macha Limonchik, actrice québécoise.",
-      "source": "https://fr.wikipedia.org/wiki/Macha_Limonchik",
+      "description": "Aerospatiale et Deutsche Airbus forment officiellement Airbus.",
+      "source": "https://fr.wikipedia.org/wiki/A%C3%A9rospatiale_(entreprise)",
+      "highlighted": false
+    },
+    {
+      "year": 1970,
+      "description": "création d'Airbus, par Roger Béteille.",
+      "source": "https://fr.wikipedia.org/wiki/Airbus_Commercial_Aircraft",
+      "highlighted": false
+    },
+    {
+      "year": 1976,
+      "description": "le dissident Vladimir Boukovski est libéré par Moscou, contre la libération du communiste Luis Corvalán, par le gouvernement chilien de Pinochet.",
+      "source": "https://fr.wikipedia.org/wiki/Vladimir_Boukovski",
+      "highlighted": false
+    },
+    {
+      "year": 1978,
+      "description": "la Dominique est admise à l'ONU.",
+      "source": "https://fr.wikipedia.org/wiki/Dominique_(pays)",
+      "highlighted": false
+    },
+    {
+      "year": 1986,
+      "description": "naissance du groupe de Rio, association visant à améliorer la coopération entre les différents pays d'Amérique latine.",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_de_Rio",
+      "highlighted": false
+    },
+    {
+      "year": 1990,
+      "description": "adoption de la Convention internationale sur la protection des droits de tous les travailleurs migrants et des membres de leur famille.",
+      "source": "https://fr.wikipedia.org/wiki/Convention_internationale_sur_la_protection_des_droits_de_tous_les_travailleurs_migrants_et_des_membres_de_leur_famille",
+      "highlighted": false
+    },
+    {
+      "year": 1994,
+      "description": "découverte de la grotte Chauvet.",
+      "source": "https://fr.wikipedia.org/wiki/Grotte_Chauvet",
+      "highlighted": false
+    },
+    {
+      "year": 1999,
+      "description": "tentative d'assassinat de Chandrika Kumaratunga, présidente du Sri Lanka.",
+      "source": "https://fr.wikipedia.org/wiki/Tentative_d'assassinat_de_Chandrika_Kumaratunga",
+      "highlighted": false
+    },
+    {
+      "year": 2003,
+      "description": "l'Iran signe le protocole additionnel au traité de non-prolifération nucléaire (TNP).",
+      "source": "https://fr.wikipedia.org/wiki/Iran",
+      "highlighted": false
+    },
+    {
+      "year": 2005,
+      "description": "bataille d'Adré, au Tchad.",
+      "source": "https://fr.wikipedia.org/wiki/Bataille_d'Adr%C3%A9",
+      "highlighted": false
+    },
+    {
+      "year": 2005,
+      "description": "victoire d'Evo Morales, aux élections générales boliviennes.",
+      "source": "https://fr.wikipedia.org/wiki/Evo_Morales",
+      "highlighted": false
+    },
+    {
+      "year": 2006,
+      "description": "inauguration en France du synchrotron SOLEIL, de 3e génération.",
+      "source": "https://fr.wikipedia.org/wiki/Synchrotron",
+      "highlighted": false
+    },
+    {
+      "year": 2013,
+      "description": "première implantation d’un cœur artificiel total, à l’hôpital européen Georges-Pompidou de Paris.",
+      "source": "https://fr.wikipedia.org/wiki/C%C5%93ur_artificiel",
+      "highlighted": false
+    },
+    {
+      "year": 2015,
+      "description": "fermeture de la fosse Kellingley, dernière mine souterraine de charbon de Grande-Bretagne, quelques jours après la clôture de la COP21 de Paris-Le Bourget.",
+      "source": "https://fr.wikipedia.org/wiki/Fosse_Kellingley",
+      "highlighted": false
+    },
+    {
+      "year": 2015,
+      "description": "L’IESG officialise le code erreur HTTP 451, en cas de censure d’un site web.",
+      "source": "https://fr.wikipedia.org/wiki/Internet_Engineering_Steering_Group",
+      "highlighted": false
+    },
+    {
+      "year": 2015,
+      "description": "sortie mondiale du septième volet de la saga de science-fiction Star Wars.",
+      "source": "https://fr.wikipedia.org/wiki/Star_Wars%2C_%C3%A9pisode_VII_%3A_Le_R%C3%A9veil_de_la_Force",
+      "highlighted": false
+    },
+    {
+      "year": 2016,
+      "description": "élections législatives en Côte-d'Ivoire.",
+      "source": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ivoiriennes_de_2016",
+      "highlighted": false
+    },
+    {
+      "year": 2017,
+      "description": "en Autriche, Sebastian Kurz, âgé de 31 ans, devient chancelier et est le plus jeune chef de gouvernement du monde.",
+      "source": "https://fr.wikipedia.org/wiki/Autriche",
+      "highlighted": false
+    },
+    {
+      "year": 2018,
+      "description": "en Belgique, annonce de la démission du Premier ministre Charles Michel, devenu en 2019 président du Conseil des chefs d'État et de gouvernement de l'Union européenne.",
+      "source": "https://fr.wikipedia.org/wiki/Belgique",
+      "highlighted": false
+    },
+    {
+      "year": 2021,
+      "description": "à Taïwan, un référendum d'origine populaire à questions multiples est organisé. Et le \"non\" l'emporte aux quatre référendums, un revers pour l'opposition.",
+      "source": "https://fr.wikipedia.org/wiki/Ta%C3%AFwan",
+      "highlighted": false
+    },
+    {
+      "year": 2023,
+      "description": "en Chine, un séisme frappe le comté de Jishishan, faisant 148 victimes et de nombreux blessés.",
+      "source": "https://fr.wikipedia.org/wiki/Chine",
+      "highlighted": false
+    },
+    {
+      "year": 2023,
+      "description": "Fiducia supplicans : autorisation donnée aux prêtres catholiques par le pape François de bénir (non sacramentellement) les personnes vivant en couple en dehors des fdéfinitions du mariage.",
+      "source": "https://fr.wikipedia.org/wiki/Fiducia_supplicans",
+      "highlighted": false
+    },
+    {
+      "year": 2023,
+      "description": "les États-Unis annoncent le lancement de l’opération Gardien de la prospérité pour mettre fin aux attaques des Houthis en mer Rouge.",
+      "source": "https://fr.wikipedia.org/wiki/%C3%89tats-Unis",
+      "highlighted": false
+    },
+    {
+      "year": 2024,
+      "description": "le pape François canonise par équipollence les seize carmélites de Compiègne (vitrail).",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_(pape)",
+      "highlighted": true
+    }
+  ],
+  "births": [
+    {
+      "year": 1574,
+      "description": "Marie-Anne de Bavière, mère de l'empereur Ferdinand III du Saint-Empire († 1616).",
+      "source": "https://fr.wikipedia.org/wiki/Marie-Anne_de_Bavi%C3%A8re_(1574-1616)",
+      "highlighted": false
+    },
+    {
+      "year": 1590,
+      "description": "Guillaume-Louis de Nassau-Sarrebruck († 1640).",
+      "source": "https://fr.wikipedia.org/wiki/Guillaume-Louis_de_Nassau-Sarrebruck",
+      "highlighted": false
+    },
+    {
+      "year": 1626,
+      "description": "Christine, reine de Suède de 1632 à 1654 (portrait ci-contre, † 1689).",
+      "source": "https://fr.wikipedia.org/wiki/Christine_de_Su%C3%A8de",
+      "highlighted": false
+    },
+    {
+      "year": 1660,
+      "description": "Jeanne-Madeleine de Hanau-Lichtenberg, comtesse de Linange et de Dabo († 1715).",
+      "source": "https://fr.wikipedia.org/wiki/Jeanne-Madeleine_de_Hanau-Lichtenberg",
+      "highlighted": false
+    },
+    {
+      "year": 1714,
+      "description": "Nicolas Ier Joseph Esterházy, homme de guerre autrichien († 1790).",
+      "source": "https://fr.wikipedia.org/wiki/Nicolas_Ier_Joseph_Esterh%C3%A1zy",
+      "highlighted": false
+    },
+    {
+      "year": 1714,
+      "description": "Philippine-Élisabeth d'Orléans, Mademoiselle de Beaujolais, fille du Régent († 1734).",
+      "source": "https://fr.wikipedia.org/wiki/Philippine-%C3%89lisabeth_d'Orl%C3%A9ans",
+      "highlighted": false
+    },
+    {
+      "year": 1724,
+      "description": "Louise de Grande-Bretagne, reine de Danemark († 1751).",
+      "source": "https://fr.wikipedia.org/wiki/Louise_de_Grande-Bretagne",
+      "highlighted": false
+    },
+    {
+      "year": 1725,
+      "description": "Camille de Lorraine, comte de Marsan (+ 1780).Victor Jaclard, né le 18 décembre 1840",
+      "source": "https://fr.wikipedia.org/wiki/Camille_de_Lorraine",
+      "highlighted": false
+    },
+    {
+      "year": 1730,
+      "description": "Sophie de Bellegarde, comtesse d'Houdetot, salonnière française († 1813).",
+      "source": "https://fr.wikipedia.org/wiki/Sophie_Lalive_de_Bellegarde",
+      "highlighted": false
+    },
+    {
+      "year": 1736,
+      "description": "Frédérique-Dorothée de Brandebourg-Schwedt, duchesse de Wurtemberg († 1798).",
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rique-Doroth%C3%A9e_de_Brandebourg-Schwedt",
+      "highlighted": false
+    },
+    {
+      "year": 1746,
+      "description": "Venanzio Rauzzini, chanteur lyrique italien († 1810).",
+      "source": "https://fr.wikipedia.org/wiki/Venanzio_Rauzzini",
+      "highlighted": false
+    },
+    {
+      "year": 1750,
+      "description": "Berthold Proly, révolutionnaire Français d'origine Belge(1794)",
+      "source": "https://fr.wikipedia.org/wiki/Berthold_Proly",
+      "highlighted": false
+    },
+    {
+      "year": 1763,
+      "description": "Félicité-Thérèse (Felicitas Theresia) de Hohenzollern-Hechingen, princesse allemande († 1834).",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Xavier_de_Hohenzollern-Hechingen",
+      "highlighted": false
+    },
+    {
+      "year": 1768,
+      "description": "Marie-Guillemine Benoist, peintre française († 1826).",
+      "source": "https://fr.wikipedia.org/wiki/Marie-Guillemine_Benoist",
+      "highlighted": false
+    },
+    {
+      "year": 1773,
+      "description": "Charles Steeb, prêtre allemand, fondateur des Sœurs de la Miséricorde de Vérone († 1856).",
+      "source": "https://fr.wikipedia.org/wiki/Charles_Steeb",
+      "highlighted": false
+    },
+    {
+      "year": 1784,
+      "description": "François Le Saulnier de Saint-Jouan, armateur et corsaire français († 1847).",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Le_Saulnier_de_Saint-Jouan",
+      "highlighted": false
+    },
+    {
+      "year": 1788,
+      "description": "Camille Pleyel, compositeur et facteur de piano (+1855)",
+      "source": "https://fr.wikipedia.org/wiki/Camille_Pleyel",
+      "highlighted": false
+    },
+    {
+      "year": 1788,
+      "description": "Heinrich Beck, peintre et conservateur de la cour d'Anhalt-Dessau (+1875)",
+      "source": "https://fr.wikipedia.org/wiki/Heinrich_Beck",
+      "highlighted": false
+    },
+    {
+      "year": 1807,
+      "description": "Gatien Marcailhou, médecin, compositeur et pédagogue Français (+ 1855)",
+      "source": "https://fr.wikipedia.org/wiki/Gatien_Marcailhou",
+      "highlighted": false
+    },
+    {
+      "year": 1824,
+      "description": "Gustave Cosson, photographe français († 1896).",
+      "source": "https://fr.wikipedia.org/wiki/Gustave_Cosson",
+      "highlighted": false
+    },
+    {
+      "year": 1826,
+      "description": "Alexandre Chatrian, écrivain Français († 1890).",
+      "source": "https://fr.wikipedia.org/wiki/Alexandre_Chatrian",
+      "highlighted": false
+    },
+    {
+      "year": 1829,
+      "description": "Guillaume de Bade, fils cadet du grand-duc Léopold Ier de Bade († 1897).",
+      "source": "https://fr.wikipedia.org/wiki/Guillaume_de_Bade_(1829-1897)",
+      "highlighted": false
+    },
+    {
+      "year": 1830,
+      "description": "Frédéric Lix († 1897).",
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Lix",
+      "highlighted": false
+    },
+    {
+      "year": 1835,
+      "description": "Elisabeth (de) Bade, princesses germanique († 1891).",
+      "source": "https://fr.wikipedia.org/wiki/1891",
+      "highlighted": false
+    },
+    {
+      "year": 1837,
+      "description": "Ernest Hoschedé, négociant français en tissu, ancêtre de l'animatrice Dorothée († 1891).",
+      "source": "https://fr.wikipedia.org/wiki/Ernest_Hosched%C3%A9",
+      "highlighted": false
+    },
+    {
+      "year": 1839,
+      "description": "Théodule Ribot, fondateur de la psychologie française († 1916).",
+      "source": "https://fr.wikipedia.org/wiki/Th%C3%A9odule-Armand_Ribot",
+      "highlighted": false
+    },
+    {
+      "year": 1840,
+      "description": "Victor Jaclard, homme politique français, en hauteur († 1903).",
+      "source": "https://fr.wikipedia.org/wiki/Victor_Jaclard",
+      "highlighted": false
+    },
+    {
+      "year": 1856,
+      "description": "Joseph John Thomson, physicien britannique († 1940).",
+      "source": "https://fr.wikipedia.org/wiki/Joseph_John_Thomson",
+      "highlighted": false
+    },
+    {
+      "year": 1862,
+      "description": "Carlo Petitti di Roreto, général et homme politique italien († 1933).",
+      "source": "https://fr.wikipedia.org/wiki/Carlo_Petitti_di_Roreto",
+      "highlighted": false
+    },
+    {
+      "year": 1863,
+      "description": "François-Ferdinand, archiduc d'Autriche († 1914).",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Ferdinand_d'Autriche",
+      "highlighted": false
+    },
+    {
+      "year": 1866,
+      "description": "Alexandre Protopopov, homme politique russe (exécuté en 1918).",
+      "source": "https://fr.wikipedia.org/wiki/Alexandre_Protopopov",
+      "highlighted": false
+    },
+    {
+      "year": 1870,
+      "description": "Saki, écrivain britannique († 1916).",
+      "source": "https://fr.wikipedia.org/wiki/Saki_(%C3%A9crivain)",
+      "highlighted": false
+    },
+    {
+      "year": 1873,
+      "description": "Francis Burton Harrison, homme politique américain († 1957)",
+      "source": "https://fr.wikipedia.org/wiki/Francis_Burton_Harrison",
+      "highlighted": false
+    },
+    {
+      "year": 1873,
+      "description": "Gratien Candace, homme politique français († 1953).",
+      "source": "https://fr.wikipedia.org/wiki/Gratien_Candace",
+      "highlighted": false
+    },
+    {
+      "year": 1878,
+      "description": "Joseph Staline, révolutionnaire russo-géorgien puis chef d'État de l'URSS († 1953).",
+      "source": "https://fr.wikipedia.org/wiki/Joseph_Staline",
+      "highlighted": false
+    },
+    {
+      "year": 1879,
+      "description": "Paul Klee, peintre suisse († 1940).",
+      "source": "https://fr.wikipedia.org/wiki/Paul_Klee",
+      "highlighted": false
+    },
+    {
+      "year": 1882,
+      "description": "William Finnemann, évêque philippin, résistant aux Japonais, « serviteur de Dieu » († 1942)",
+      "source": "https://fr.wikipedia.org/wiki/William_Finnemann",
+      "highlighted": false
+    },
+    {
+      "year": 1883,
+      "description": "Raimu, acteur français († 1946).",
+      "source": "https://fr.wikipedia.org/wiki/Raimu",
+      "highlighted": false
+    },
+    {
+      "year": 1886,
+      "description": "Ty Cobb, joueur de baseball américain († 1961).",
+      "source": "https://fr.wikipedia.org/wiki/Ty_Cobb",
+      "highlighted": false
+    },
+    {
+      "year": 1888,
+      "description": "Charles-Albert, archiduc d'Autriche († 1951).",
+      "source": "https://fr.wikipedia.org/wiki/Charles-Albert_de_Habsbourg-Altenbourg",
+      "highlighted": false
+    },
+    {
+      "year": 1888,
+      "description": "Gladys Cooper, actrice britannique († 1971).",
+      "source": "https://fr.wikipedia.org/wiki/Gladys_Cooper",
+      "highlighted": false
+    },
+    {
+      "year": 1890,
+      "description": "Edwin Howard Armstrong, ingénieur américain († 1954).",
+      "source": "https://fr.wikipedia.org/wiki/Edwin_Howard_Armstrong",
+      "highlighted": false
+    },
+    {
+      "year": 1894,
+      "description": "Alfred Schlemm, général d'armée allemand († 1986).",
+      "source": "https://fr.wikipedia.org/wiki/Alfred_Schlemm",
+      "highlighted": false
+    },
+    {
+      "year": 1898,
+      "description": "Fletcher Henderson, pianiste, compositeur et arrangeur américain († 1952).",
+      "source": "https://fr.wikipedia.org/wiki/Fletcher_Henderson",
+      "highlighted": false
+    },
+    {
+      "year": 1899,
+      "description": "Pierre Forest, homme politique français († 1984).",
+      "source": "https://fr.wikipedia.org/wiki/Pierre_Forest_(homme_politique)",
+      "highlighted": false
+    },
+    {
+      "year": 1901,
+      "description": "Maurice Audubert-Boussat, professeur et écrivain français († 1992).",
+      "source": "https://fr.wikipedia.org/wiki/1992",
+      "highlighted": false
+    },
+    {
+      "year": 1902,
+      "description": "Bruno Zauli, dirigeant sportif italien († 1963).",
+      "source": "https://fr.wikipedia.org/wiki/Bruno_Zauli",
+      "highlighted": false
+    },
+    {
+      "year": 1903,
+      "description": "Rachel Auerbach, journaliste, historienne et écrivaine juive polonaise († 1976).",
+      "source": "https://fr.wikipedia.org/wiki/Rachel_Auerbach",
+      "highlighted": false
+    },
+    {
+      "year": 1904,
+      "description": "George Stevens, réalisateur, scénariste et producteur américain († 1975).",
+      "source": "https://fr.wikipedia.org/wiki/George_Stevens",
+      "highlighted": false
+    },
+    {
+      "year": 1905,
+      "description": "Ferd Johnson, auteur de bande dessinée américain († 1996).",
+      "source": "https://fr.wikipedia.org/wiki/Ferd_Johnson",
+      "highlighted": false
+    },
+    {
+      "year": 1906,
+      "description": "Ferdinand Alquié, écrivain et philosophe français († 1985).",
+      "source": "https://fr.wikipedia.org/wiki/Ferdinand_Alqui%C3%A9",
+      "highlighted": false
+    },
+    {
+      "year": 1907,
+      "description": "Éric de Montmollin, écrivain, enseignant et journaliste vaudois († 2011).",
+      "source": "https://fr.wikipedia.org/wiki/%C3%89ric_de_Montmollin",
+      "highlighted": false
+    },
+    {
+      "year": 1907,
+      "description": "Louis Guillaume, écrivain et poète français, († 1971).",
+      "source": "https://fr.wikipedia.org/wiki/Louis_Guillaume",
+      "highlighted": false
+    },
+    {
+      "year": 1908,
+      "description": "Albert Schwartz, nageur américain († 1986).",
+      "source": "https://fr.wikipedia.org/wiki/Albert_Schwartz_(natation)",
+      "highlighted": false
+    },
+    {
+      "year": 1909,
+      "description": "Yvonne Cormeau, agent du service secret britannique († 1997).",
+      "source": "https://fr.wikipedia.org/wiki/Yvonne_Cormeau",
+      "highlighted": false
+    },
+    {
+      "year": 1910,
+      "description": "Eric Tindill, joueur de rugby et de cricket néo-zélandais († 2010).",
+      "source": "https://fr.wikipedia.org/wiki/Eric_Tindill",
+      "highlighted": false
+    },
+    {
+      "year": 1911,
+      "description": "Jules Dassin, réalisateur américain († 2008).",
+      "source": "https://fr.wikipedia.org/wiki/Jules_Dassin",
+      "highlighted": false
+    },
+    {
+      "year": 1912,
+      "description": "Robert Legrand, historien français, spécialiste de la Révolution française et de Gracchus Babeuf († 2006).Vivian Bullwinkel, née le 18 décembre 1915",
+      "source": "https://fr.wikipedia.org/wiki/Robert_Legrand_(historien)",
+      "highlighted": false
+    },
+    {
+      "year": 1913,
+      "description": "Alfred Bester, écrivain américain († 1987).",
+      "source": "https://fr.wikipedia.org/wiki/Alfred_Bester",
+      "highlighted": false
+    },
+    {
+      "year": 1913,
+      "description": "Willy Brandt, journaliste puis chancelier allemand, prix Nobel de la paix († 1992).",
+      "source": "https://fr.wikipedia.org/wiki/Willy_Brandt",
+      "highlighted": false
+    },
+    {
+      "year": 1914,
+      "description": "Adolf Diekmann, commandant allemand SS co-responsable à Oradour-sur-Glane († 1944).",
+      "source": "https://fr.wikipedia.org/wiki/Adolf_Diekmann",
+      "highlighted": false
+    },
+    {
+      "year": 1914,
+      "description": "Aimé Teisseire, militaire français († 2008).",
+      "source": "https://fr.wikipedia.org/wiki/Aim%C3%A9_Teisseire",
+      "highlighted": false
+    },
+    {
+      "year": 1915,
+      "description": "Bill Zuckert, acteur américain († 1997).",
+      "source": "https://fr.wikipedia.org/wiki/Bill_Zuckert",
+      "highlighted": false
+    },
+    {
+      "year": 1915,
+      "description": "Dario Mangiarotti, escrimeur italien († 2010).",
+      "source": "https://fr.wikipedia.org/wiki/Dario_Mangiarotti",
+      "highlighted": false
+    },
+    {
+      "year": 1915,
+      "description": "Peter Laslett, historien et anthropologue anglais († 2001).",
+      "source": "https://fr.wikipedia.org/wiki/Peter_Laslett",
+      "highlighted": false
+    },
+    {
+      "year": 1915,
+      "description": "Pierre Khantine, résistant français († 1944).",
+      "source": "https://fr.wikipedia.org/wiki/Pierre_Khantine",
+      "highlighted": false
+    },
+    {
+      "year": 1915,
+      "description": "Vintila Horia, écrivain roumain d'expression française († 1992).",
+      "source": "https://fr.wikipedia.org/wiki/Vintila_Horia",
+      "highlighted": false
+    },
+    {
+      "year": 1915,
+      "description": "Vivian Bullwinkel, infirmière de l'armée australienne († 2000).",
+      "source": "https://fr.wikipedia.org/wiki/Vivian_Bullwinkel",
+      "highlighted": false
+    },
+    {
+      "year": 1916,
+      "description": "Betty Grable, actrice, danseuse, chanteuse et pin-up américaine († 1973).",
+      "source": "https://fr.wikipedia.org/wiki/Betty_Grable",
+      "highlighted": false
+    },
+    {
+      "year": 1916,
+      "description": "Pauline Morrow Austin, physicienne et météorologue américaine († 2011).",
+      "source": "https://fr.wikipedia.org/wiki/Pauline_Morrow_Austin",
+      "highlighted": false
+    },
+    {
+      "year": 1917,
+      "description": "Ossie Davis, acteur, réalisateur, scénariste et producteur américain († 2005).",
+      "source": "https://fr.wikipedia.org/wiki/Ossie_Davis",
+      "highlighted": false
+    },
+    {
+      "year": 1918,
+      "description": "Pierre Desgraupes, journaliste et homme de télévision français († 1993).",
+      "source": "https://fr.wikipedia.org/wiki/Pierre_Desgraupes",
+      "highlighted": false
+    },
+    {
+      "year": 1920,
+      "description": "Eddy Marnay, parolier français († 2003).",
+      "source": "https://fr.wikipedia.org/wiki/Eddy_Marnay",
+      "highlighted": false
+    },
+    {
+      "year": 1921,
+      "description": "Nelly Benedetti, comédienne († 2011).",
+      "source": "https://fr.wikipedia.org/wiki/Nelly_Benedetti",
+      "highlighted": false
+    },
+    {
+      "year": 1921,
+      "description": "Youri Nikouline, clown et acteur russe († 1997).",
+      "source": "https://fr.wikipedia.org/wiki/Iouri_Nikouline",
+      "highlighted": false
+    },
+    {
+      "year": 1922,
+      "description": "Mariya Dolina, aviatrice et héroïne soviétique († 2010).",
+      "source": "https://fr.wikipedia.org/wiki/Maria_Dolina",
+      "highlighted": false
+    },
+    {
+      "year": 1922,
+      "description": "Paul Van Aerschodt, militant politique belge († 2011).",
+      "source": "https://fr.wikipedia.org/wiki/Paul_Van_Aerschodt",
+      "highlighted": false
+    },
+    {
+      "year": 1923,
+      "description": "Lotti van der Gaag, peintre et sculptrice néerlandaise († 1999).",
+      "source": "https://fr.wikipedia.org/wiki/Lotti_van_der_Gaag",
+      "highlighted": false
+    },
+    {
+      "year": 1925,
+      "description": "John Szarkowski, photographe américain († 2007).",
+      "source": "https://fr.wikipedia.org/wiki/John_Szarkowski",
+      "highlighted": false
+    },
+    {
+      "year": 1927,
+      "description": "Roméo LeBlanc, journaliste et homme politique canadien, 25e gouverneur général du Canada († 2009).",
+      "source": "https://fr.wikipedia.org/wiki/Rom%C3%A9o_LeBlanc",
+      "highlighted": false
+    },
+    {
+      "year": 1928,
+      "description": "Galt MacDermot, pianiste et compositeur d’origine québécoise († 2018).",
+      "source": "https://fr.wikipedia.org/wiki/Galt_MacDermot",
+      "highlighted": false
+    },
+    {
+      "year": 1928,
+      "description": "Georges Rhigas, peintre et lithographe grec vivant en France.",
+      "source": "https://fr.wikipedia.org/wiki/Rhigas_(artiste)",
+      "highlighted": false
+    },
+    {
+      "year": 1929,
+      "description": "Józef Glemp, cardinal polonais archevêque de Varsovie († 2013).",
+      "source": "https://fr.wikipedia.org/wiki/J%C3%B3zef_Glemp",
+      "highlighted": false
+    },
+    {
+      "year": 1929,
+      "description": "Serge Deyglun, animateur, chanteur et acteur québécois († 1972).",
+      "source": "https://fr.wikipedia.org/wiki/Serge_Deyglun",
+      "highlighted": false
+    },
+    {
+      "year": 1930,
+      "description": "André Tubeuf, écrivain, philosophe et critique musical français († 2021).",
+      "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Tubeuf",
+      "highlighted": false
+    },
+    {
+      "year": 1931,
+      "description": "André S. Labarthe, critique de cinéma, producteur, réalisateur et scénariste français († 2018).",
+      "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_S._Labarthe",
+      "highlighted": false
+    },
+    {
+      "year": 1931,
+      "description": "François-Henri de Virieu, journaliste français († 1997).",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Henri_de_Virieu",
+      "highlighted": false
+    },
+    {
+      "year": 1931,
+      "description": "Gatien Lapointe, écrivain et poète canadien († 1983).",
+      "source": "https://fr.wikipedia.org/wiki/Gatien_Lapointe",
+      "highlighted": false
+    },
+    {
+      "year": 1931,
+      "description": "Jacques Grand'Maison, écrivain, sociologue, théologien, enseignant et prêtre québécois († 2016).",
+      "source": "https://fr.wikipedia.org/wiki/Jacques_Grand'Maison",
+      "highlighted": false
+    },
+    {
+      "year": 1932,
+      "description": "Nikolaï Roukavichnikov, cosmonaute soviétique († 2002).",
+      "source": "https://fr.wikipedia.org/wiki/Nikola%C3%AF_Roukavichnikov",
+      "highlighted": false
+    },
+    {
+      "year": 1932,
+      "description": "Roger Smith, acteur et scénariste américain († 2017).",
+      "source": "https://fr.wikipedia.org/wiki/Roger_Smith_(acteur)",
+      "highlighted": false
+    },
+    {
+      "year": 1934,
+      "description": "Boris Volynov, cosmonaute soviétique.Michael Moorcock, né en 1939",
+      "source": "https://fr.wikipedia.org/wiki/Boris_Volynov",
+      "highlighted": false
+    },
+    {
+      "year": 1934,
+      "description": "François Essig, haut fonctionnaire français.",
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9l%C3%A9gation_interminist%C3%A9rielle_%C3%A0_l'am%C3%A9nagement_du_territoire_et_%C3%A0_l'attractivit%C3%A9_r%C3%A9gionale",
+      "highlighted": false
+    },
+    {
+      "year": 1935,
+      "description": "Else Baker, survivante Allemande des camps de la mort",
+      "highlighted": false
+    },
+    {
+      "year": 1935,
+      "description": "Rosemary Leach, actrice britannique (+ 2017).",
+      "source": "https://fr.wikipedia.org/wiki/Rosemary_Leach",
+      "highlighted": false
+    },
+    {
+      "year": 1937,
+      "description": "Graziano Mancinelli, cavalier italien champion olympique (+ 1992).",
+      "source": "https://fr.wikipedia.org/wiki/Graziano_Mancinelli",
+      "highlighted": false
+    },
+    {
+      "year": 1938,
+      "description": "Chas Chandler, bassiste britannique du groupe The Animals († 1996).",
+      "source": "https://fr.wikipedia.org/wiki/Chas_Chandler",
+      "highlighted": false
+    },
+    {
+      "year": 1938,
+      "description": "Roger E. Mosley, acteur américain († 2022).",
+      "source": "https://fr.wikipedia.org/wiki/Roger_E._Mosley",
+      "highlighted": false
+    },
+    {
+      "year": 1939,
+      "description": "Michael Moorcock, écrivain britannique.",
+      "source": "https://fr.wikipedia.org/wiki/Michael_Moorcock",
+      "highlighted": false
+    },
+    {
+      "year": 1940,
+      "description": "Michel Ugon, ingénieur et inventeur français († 2021).",
+      "source": "https://fr.wikipedia.org/wiki/Michel_Ugon",
+      "highlighted": false
+    },
+    {
+      "year": 1941,
+      "description": "Jan Kowalczyk, cavalier polonais champion olympique († 2020).",
+      "source": "https://fr.wikipedia.org/wiki/Jan_Kowalczyk",
+      "highlighted": false
+    },
+    {
+      "year": 1943,
+      "description": "Alan Rudolph, réalisateur, scénariste et producteur américain.",
+      "source": "https://fr.wikipedia.org/wiki/Alan_Rudolph",
+      "highlighted": false
+    },
+    {
+      "year": 1943,
+      "description": "Bobby Keys, musicien américain saxophoniste (The Rolling Stones, † 2014).",
+      "source": "https://fr.wikipedia.org/wiki/Bobby_Keys",
+      "highlighted": false
+    },
+    {
+      "year": 1943,
+      "description": "Keith Richards, musicien britannique, guitariste du groupe The Rolling Stones.",
+      "source": "https://fr.wikipedia.org/wiki/Keith_Richards",
+      "highlighted": false
+    },
+    {
+      "year": 1944,
+      "description": "André Caron, homme politique canadien († 1997).",
+      "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Caron",
+      "highlighted": false
+    },
+    {
+      "year": 1945,
+      "description": "Jean Pronovost, hockeyeur professionnel québécois.",
+      "source": "https://fr.wikipedia.org/wiki/Jean_Pronovost",
+      "highlighted": false
+    },
+    {
+      "year": 1945,
+      "description": "Robert Eads, homme trans américain († 1999).",
+      "source": "https://fr.wikipedia.org/wiki/Robert_Eads",
+      "highlighted": false
+    },
+    {
+      "year": 1945,
+      "description": "Thierry Desmarest, homme d'affaires français.",
+      "source": "https://fr.wikipedia.org/wiki/Thierry_Desmarest",
+      "highlighted": false
+    },
+    {
+      "year": 1946,
+      "description": "Steve Biko, militant anti-apartheid sud-africain († 1977).",
+      "source": "https://fr.wikipedia.org/wiki/Steve_Biko",
+      "highlighted": false
+    },
+    {
+      "year": 1946,
+      "description": "Steven Spielberg, réalisateur américain.Laurent Voulzy (né en 1948) au festival breton des Vieilles Charrues de 2016.",
+      "source": "https://fr.wikipedia.org/wiki/Steven_Spielberg",
+      "highlighted": false
+    },
+    {
+      "year": 1947,
+      "description": "Jean Musy, compositeur et arrangeur français.",
+      "source": "https://fr.wikipedia.org/wiki/Jean_Musy",
+      "highlighted": false
+    },
+    {
+      "year": 1948,
+      "description": "Edmund Kemper, tueur en série américain.",
+      "source": "https://fr.wikipedia.org/wiki/Edmund_Kemper",
+      "highlighted": false
+    },
+    {
+      "year": 1948,
+      "description": "Laurent Voulzy, compositeur et chanteur français.",
+      "source": "https://fr.wikipedia.org/wiki/Laurent_Voulzy",
+      "highlighted": false
+    },
+    {
+      "year": 1948,
+      "description": "Mimmo Paladino, peintre et sculpteur italien.",
+      "source": "https://fr.wikipedia.org/wiki/Mimmo_Paladino",
+      "highlighted": false
+    },
+    {
+      "year": 1949,
+      "description": "Frédéric Lopez, raseteur français.",
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Lopez_(raseteur)",
+      "highlighted": false
+    },
+    {
+      "year": 1949,
+      "description": "László Branikovits, footballeur hongrois († 2020).",
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Branikovits",
+      "highlighted": false
+    },
+    {
+      "year": 1949,
+      "description": "Wanaro N'Godrella, joueur de tennis français († 2016).",
+      "source": "https://fr.wikipedia.org/wiki/Wanaro_N'Godrella",
+      "highlighted": false
+    },
+    {
+      "year": 1951,
+      "description": "Andy Thomas, astronaute américain.",
+      "source": "https://fr.wikipedia.org/wiki/Andrew_Thomas",
+      "highlighted": false
+    },
+    {
+      "year": 1951,
+      "description": "Pape Diouf, journaliste sportif et dirigeant de club de football franco-sénégalais († 2020).",
+      "source": "https://fr.wikipedia.org/wiki/Pape_Diouf_(football)",
+      "highlighted": false
+    },
+    {
+      "year": 1951,
+      "description": "Vladimir Yumin, lutteur soviétique champion olympique († 2016).",
+      "source": "https://fr.wikipedia.org/wiki/Vladimir_Yumin",
+      "highlighted": false
+    },
+    {
+      "year": 1952,
+      "description": "Bettina Rheims, photographe française.",
+      "source": "https://fr.wikipedia.org/wiki/Bettina_Rheims",
+      "highlighted": false
+    },
+    {
+      "year": 1953,
+      "description": "Daniel Poliquin, romancier et traducteur canadien.",
+      "source": "https://fr.wikipedia.org/wiki/Daniel_Poliquin",
+      "highlighted": false
+    },
+    {
+      "year": 1953,
+      "description": "Elliot Easton, guitariste américain du groupe The Cars.",
+      "source": "https://fr.wikipedia.org/wiki/Elliot_Easton",
+      "highlighted": false
+    },
+    {
+      "year": 1954,
+      "description": "Ray Liotta, acteur américain († 2022).Brad Pitt, né le 18 décembre 1963",
+      "source": "https://fr.wikipedia.org/wiki/Ray_Liotta",
+      "highlighted": false
+    },
+    {
+      "year": 1955,
+      "description": "André Geerts, auteur de bande dessinée belge († 2010).",
+      "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Geerts",
+      "highlighted": false
+    },
+    {
+      "year": 1956,
+      "description": "Reinhold Ewald, spationaute Allemand.",
+      "source": "https://fr.wikipedia.org/wiki/Reinhold_Ewald",
+      "highlighted": false
+    },
+    {
+      "year": 1957,
+      "description": "Vincent Carraud, philosophe Français.",
+      "source": "https://fr.wikipedia.org/wiki/Vincent_Carraud",
+      "highlighted": false
+    },
+    {
+      "year": 1958,
+      "description": "Marie-Pierre de La Gontrie, avocate et femme politique française.",
+      "source": "https://fr.wikipedia.org/wiki/Marie-Pierre_de_La_Gontrie",
+      "highlighted": false
+    },
+    {
+      "year": 1959,
+      "description": "Jean-Philippe Puymartin, acteur et réalisateur Français.",
+      "source": "https://fr.wikipedia.org/wiki/Jean-Philippe_Puymartin",
+      "highlighted": false
+    },
+    {
+      "year": 1959,
+      "description": "Pascal Wintzer, évêque catholique français, archevêque de Poitiers depuis 2012.",
+      "source": "https://fr.wikipedia.org/wiki/Pascal_Wintzer",
+      "highlighted": false
+    },
+    {
+      "year": 1960,
+      "description": "Yoon Suk-yeol, avocat et homme d'État sud-coréen, président de la république de Corée du 10 mai 2022 au 4 avril 2025.",
+      "source": "https://fr.wikipedia.org/wiki/Yoon_Suk-yeol",
+      "highlighted": false
+    },
+    {
+      "year": 1961,
+      "description": "A. M. Homes, écrivaine américaine.",
+      "source": "https://fr.wikipedia.org/wiki/A._M._Homes",
+      "highlighted": false
+    },
+    {
+      "year": 1961,
+      "description": "Bernard Sévigny, homme politique québécois.",
+      "source": "https://fr.wikipedia.org/wiki/Bernard_S%C3%A9vigny",
+      "highlighted": false
+    },
+    {
+      "year": 1961,
+      "description": "Brian Orser, patineur artistique canadien.",
+      "source": "https://fr.wikipedia.org/wiki/Brian_Orser",
+      "highlighted": false
+    },
+    {
+      "year": 1961,
+      "description": "Michel Vuillermoz, acteur et metteur en scène français.",
+      "source": "https://fr.wikipedia.org/wiki/Michel_Vuillermoz",
+      "highlighted": false
+    },
+    {
+      "year": 1962,
+      "description": "Claude Askolovitch, journaliste français de radio et de télévision, essayiste, chroniqueur.",
+      "source": "https://fr.wikipedia.org/wiki/Claude_Askolovitch",
+      "highlighted": false
+    },
+    {
+      "year": 1963,
+      "description": "Brad Pitt, acteur américain.Gianluca Pagliuca, né le 18 décembre 1966",
+      "source": "https://fr.wikipedia.org/wiki/Brad_Pitt",
+      "highlighted": false
+    },
+    {
+      "year": 1963,
+      "description": "Djemel Barek, acteur et metteur en scène franco-algérien († 2020).",
+      "source": "https://fr.wikipedia.org/wiki/Djemel_Barek",
+      "highlighted": false
+    },
+    {
+      "year": 1963,
+      "description": "Isabelle Duchesnay, patineuse artistique canadienne et française.",
+      "source": "https://fr.wikipedia.org/wiki/Isabelle_Duchesnay",
+      "highlighted": false
+    },
+    {
+      "year": 1963,
+      "description": "Pauline Ester, chanteuse française.",
+      "source": "https://fr.wikipedia.org/wiki/Pauline_Ester",
+      "highlighted": false
+    },
+    {
+      "year": 1964,
+      "description": "Frédéric Deban, comédien français.",
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Deban",
+      "highlighted": false
+    },
+    {
+      "year": 1964,
+      "description": "Pierre Nkurunziza, enseignant burundais devenu président de la République († 2020).",
+      "source": "https://fr.wikipedia.org/wiki/Pierre_Nkurunziza",
+      "highlighted": false
+    },
+    {
+      "year": 1964,
+      "description": "Stone Cold Steve Austin, catcheur américain.",
+      "source": "https://fr.wikipedia.org/wiki/Stone_Cold_Steve_Austin",
+      "highlighted": false
+    },
+    {
+      "year": 1965,
+      "description": "Sebastian Grigg, homme politique britannique.",
+      "source": "https://fr.wikipedia.org/wiki/Sebastian_Grigg_(4e_baron_Altrincham)",
+      "highlighted": false
+    },
+    {
+      "year": 1966,
+      "description": "Gianluca Pagliuca, footballeur italien.",
+      "source": "https://fr.wikipedia.org/wiki/Gianluca_Pagliuca",
+      "highlighted": false
+    },
+    {
+      "year": 1968,
+      "description": "Casper Van Dien, acteur américain.",
+      "source": "https://fr.wikipedia.org/wiki/Casper_Van_Dien",
+      "highlighted": false
+    },
+    {
+      "year": 1969,
+      "description": "Alexia Laroche-Joubert, productrice et animatrice de télévision française.",
+      "source": "https://fr.wikipedia.org/wiki/Alexia_Laroche-Joubert",
+      "highlighted": false
+    },
+    {
+      "year": 1969,
+      "description": "Justin Edinburgh, footballeur puis entraîneur anglais († 2019).",
+      "source": "https://fr.wikipedia.org/wiki/Justin_Edinburgh",
+      "highlighted": false
+    },
+    {
+      "year": 1969,
+      "description": "Santiago Cañizares, footballeur espagnol.",
+      "source": "https://fr.wikipedia.org/wiki/Santiago_Ca%C3%B1izares",
+      "highlighted": false
+    },
+    {
+      "year": 1970,
+      "description": "DMX, rappeur américain († 2021).",
+      "source": "https://fr.wikipedia.org/wiki/DMX_(rappeur)",
+      "highlighted": false
+    },
+    {
+      "year": 1970,
+      "description": "Lucious Harris, basketteur américain.",
+      "source": "https://fr.wikipedia.org/wiki/Lucious_Harris",
+      "highlighted": false
+    },
+    {
+      "year": 1970,
+      "description": "Miles Marshall Lewis, écrivain américain.",
+      "source": "https://fr.wikipedia.org/wiki/Miles_Marshall_Lewis",
+      "highlighted": false
+    },
+    {
+      "year": 1970,
+      "description": "Rob Van Dam, catcheur américain.",
+      "source": "https://fr.wikipedia.org/wiki/Rob_Van_Dam",
+      "highlighted": false
+    },
+    {
+      "year": 1970,
+      "description": "Yutaka Aihara, gymnaste japonais.",
+      "source": "https://fr.wikipedia.org/wiki/Yutaka_Aihara",
       "highlighted": false
     },
     {
       "year": 1971,
-      "description": "Antoine Rigaudeau, basketteur français.",
-      "source": "https://fr.wikipedia.org/wiki/Antoine_Rigaudeau",
+      "description": "Arantxa Sánchez Vicario, joueuse de tennis espagnole.",
+      "source": "https://fr.wikipedia.org/wiki/Arantxa_S%C3%A1nchez_Vicario",
       "highlighted": false
     },
     {
       "year": 1971,
-      "description": "Claire Forlani, actrice britannique.",
-      "source": "https://fr.wikipedia.org/wiki/Claire_Forlani",
+      "description": "Lucy Deakins, actrice américaine.",
+      "source": "https://fr.wikipedia.org/wiki/Lucy_Deakins",
       "highlighted": false
     },
     {
       "year": 1972,
-      "description": "Iván Pedroso, athlète cubain spécialiste du saut en longueur, champion olympique.",
-      "source": "https://fr.wikipedia.org/wiki/Iv%C3%A1n_Pedroso",
+      "description": "Rebecca Manzoni, journaliste française de radio et de télévision.",
+      "source": "https://fr.wikipedia.org/wiki/Rebecca_Manzoni",
       "highlighted": false
     },
     {
       "year": 1973,
-      "description": "Paula Radcliffe, athlète britannique.",
-      "source": "https://fr.wikipedia.org/wiki/Paula_Radcliffe",
-      "highlighted": false
-    },
-    {
-      "year": 1973,
-      "description": "Rian Johnson, scénariste et réalisateur américain.",
-      "source": "https://fr.wikipedia.org/wiki/Rian_Johnson",
+      "description": "Fatuma Roba, marathonienne éthiopienne championne olympique.",
+      "source": "https://fr.wikipedia.org/wiki/Fatuma_Roba",
       "highlighted": false
     },
     {
       "year": 1974,
-      "description": "Giovanni Ribisi, acteur américain.",
-      "source": "https://fr.wikipedia.org/wiki/Giovanni_Ribisi",
+      "description": "Mazarine Pingeot, écrivaine française.",
+      "source": "https://fr.wikipedia.org/wiki/Mazarine_Pingeot",
       "highlighted": false
     },
     {
       "year": 1975,
-      "description": "Milla Jovovich, mannequin, actrice et chanteuse américaine.",
-      "source": "https://fr.wikipedia.org/wiki/Milla_Jovovich",
+      "description": "Cyril Jeunechamp, footballeur français.Christina Aguilera, à San Remo, née le 18 décembre 1980.",
+      "source": "https://fr.wikipedia.org/wiki/Cyril_Jeunechamp",
+      "highlighted": false
+    },
+    {
+      "year": 1975,
+      "description": "Sia, chanteuse australienne.",
+      "source": "https://fr.wikipedia.org/wiki/Sia_(chanteuse)",
+      "highlighted": false
+    },
+    {
+      "year": 1975,
+      "description": "Trish Stratus, catcheuse américaine.",
+      "source": "https://fr.wikipedia.org/wiki/Trish_Stratus",
       "highlighted": false
     },
     {
       "year": 1976,
-      "description": "Éric Bédard, patineur de vitesse québécois sur courte piste.",
-      "source": "https://fr.wikipedia.org/wiki/%C3%89ric_B%C3%A9dard_(patinage_de_vitesse_sur_piste_courte)",
-      "highlighted": false
-    },
-    {
-      "year": 1976,
-      "description": "Patrick Müller, footballeur suisse.",
-      "source": "https://fr.wikipedia.org/wiki/Patrick_M%C3%BCller",
+      "description": "Véronic DiCaire, imitatrice-chanteuse canadienne.",
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A9ronic_DiCaire",
       "highlighted": false
     },
     {
       "year": 1977,
-      "description": "Arnaud Clément, joueur de tennis français.",
-      "source": "https://fr.wikipedia.org/wiki/Arnaud_Cl%C3%A9ment",
+      "description": "Axwell, disc-jockey et producteur de musique house suédois.",
+      "source": "https://fr.wikipedia.org/wiki/Axwell",
+      "highlighted": false
+    },
+    {
+      "year": 1978,
+      "description": "Katie Holmes, actrice américaine.",
+      "source": "https://fr.wikipedia.org/wiki/Katie_Holmes",
       "highlighted": false
     },
     {
       "year": 1979,
-      "description": "Jaimee Foxworth, actrice américaine.",
-      "source": "https://fr.wikipedia.org/wiki/Jaimee_Foxworth",
+      "description": "Phillip Heath, bodybuilder américain.",
+      "source": "https://fr.wikipedia.org/wiki/Phillip_Heath",
       "highlighted": false
     },
     {
-      "year": 1981,
-      "description": "Tim Wiese, footballeur international allemand.",
-      "source": "https://fr.wikipedia.org/wiki/Tim_Wiese",
+      "year": 1980,
+      "description": "Christina Aguilera, chanteuse américaine.",
+      "source": "https://fr.wikipedia.org/wiki/Christina_Aguilera",
       "highlighted": false
     },
     {
       "year": 1982,
-      "description": "Benjamin Nicholas « Ben » Hunter Goldwasser, musicien américain du groupe MGMT.",
-      "source": "https://fr.wikipedia.org/wiki/Ben_Goldwasser",
+      "description": "Cédric O, homme politique français.",
+      "source": "https://fr.wikipedia.org/wiki/C%C3%A9dric_O",
+      "highlighted": false
+    },
+    {
+      "year": 1982,
+      "description": "Murphy Lee, rappeur américain.",
+      "source": "https://fr.wikipedia.org/wiki/Murphy_Lee",
       "highlighted": false
     },
     {
       "year": 1983,
-      "description": "Mako Oda, actrice pornographique japonaise.",
-      "source": "https://fr.wikipedia.org/wiki/Mako_Oda",
+      "description": "Lawrence Arcouette, acteur et photographe québécois.",
+      "source": "https://fr.wikipedia.org/wiki/Lawrence_Arcouette",
       "highlighted": false
     },
     {
-      "year": 1983,
-      "description": "Sébastien Ogier, pilote automobile français.",
-      "source": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Ogier",
+      "year": 1984,
+      "description": "Brian Boyle, hockeyeur sur glace américain.",
+      "source": "https://fr.wikipedia.org/wiki/Brian_Boyle",
+      "highlighted": false
+    },
+    {
+      "year": 1984,
+      "description": "Giuliano Razzoli, skieur alpin italien.",
+      "source": "https://fr.wikipedia.org/wiki/Giuliano_Razzoli",
       "highlighted": false
     },
     {
       "year": 1986,
-      "description": "Julian Palmieri, footballeur français.",
-      "source": "https://fr.wikipedia.org/wiki/Julian_Palmieri",
+      "description": "Chris Carter, joueur de baseball américain.",
+      "source": "https://fr.wikipedia.org/wiki/Chris_Carter_(baseball%2C_1986)",
       "highlighted": false
     },
     {
       "year": 1986,
-      "description": "Vanessa Zima, actrice américaine.",
-      "source": "https://fr.wikipedia.org/wiki/Vanessa_Zima",
+      "description": "François Hamelin, patineur de vitesse sur courte piste québécois.",
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Hamelin",
+      "highlighted": false
+    },
+    {
+      "year": 1986,
+      "description": "Vincenzo Sofo, homme politique Italien, époux de Marion Maréchal.",
+      "source": "https://fr.wikipedia.org/wiki/Vincenzo_Sofo",
       "highlighted": false
     },
     {
       "year": 1987,
-      "description": "Ophélie Meunier, mannequin et journaliste française.",
-      "source": "https://fr.wikipedia.org/wiki/Oph%C3%A9lie_Meunier",
+      "description": "Alina Plugaru, actrice pornographique roumaine.",
+      "source": "https://fr.wikipedia.org/wiki/Alina_Plugaru",
       "highlighted": false
     },
     {
-      "year": 1988,
-      "description": "Amélie Lacoste, patineuse artistique canadienne.",
-      "source": "https://fr.wikipedia.org/wiki/Am%C3%A9lie_Lacoste",
-      "highlighted": false
-    },
-    {
-      "year": 1988,
-      "description": "David Rudisha, athlète kényan, spécialiste du 800 mètres.",
-      "source": "https://fr.wikipedia.org/wiki/David_Rudisha",
-      "highlighted": false
-    },
-    {
-      "year": 1988,
-      "description": "Jessi, artiste sud-coréenne.",
-      "source": "https://fr.wikipedia.org/wiki/Jessi",
+      "year": 1987,
+      "description": "Miki Andō, patineuse japonaise.",
+      "source": "https://fr.wikipedia.org/wiki/Miki_And%C5%8D",
       "highlighted": false
     },
     {
       "year": 1989,
-      "description": "André Ayew, footballeur international ghanéen.",
-      "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Ayew",
+      "description": "Ashley Benson, actrice et mannequin américaine.",
+      "source": "https://fr.wikipedia.org/wiki/Ashley_Benson",
+      "highlighted": false
+    },
+    {
+      "year": 1990,
+      "description": "Victor Hedman, hockeyeur sur glace suédois.",
+      "source": "https://fr.wikipedia.org/wiki/Victor_Hedman",
+      "highlighted": false
+    },
+    {
+      "year": 1990,
+      "description": "Yaya Diomandé, écrivain ivoirien.",
+      "source": "https://fr.wikipedia.org/wiki/Yaya_Diomand%C3%A9",
       "highlighted": false
     },
     {
       "year": 1991,
-      "description": "Léo Bureau-Blouin, homme politique québécois.",
-      "source": "https://fr.wikipedia.org/wiki/L%C3%A9o_Bureau-Blouin",
+      "description": "Jacques Auberger, musicien français.",
+      "source": "https://fr.wikipedia.org/wiki/Jacques_(musicien)",
       "highlighted": false
     },
     {
-      "year": 1993,
-      "description": "Chavano Rainier « Buddy » Hield, basketteur bahaméen.",
-      "source": "https://fr.wikipedia.org/wiki/Buddy_Hield",
+      "year": 1992,
+      "description": "Bridgit Mendler, actrice et chanteuse américaine.",
+      "source": "https://fr.wikipedia.org/wiki/Bridgit_Mendler",
       "highlighted": false
     },
     {
-      "year": 1996,
-      "description": "Kungs (Valentin Brunel), DJ, auteur-compositeur et musicien français.",
-      "source": "https://fr.wikipedia.org/wiki/Kungs",
+      "year": 1992,
+      "description": "Kristen Faulkner, cycliste américaine, championne olympique.",
+      "source": "https://fr.wikipedia.org/wiki/Kristen_Faulkner",
       "highlighted": false
     },
     {
-      "year": 1997,
-      "description": "Jessie Eldridge, joueuse de hockey canadienne.",
-      "source": "https://fr.wikipedia.org/wiki/Jessie_Eldridge",
+      "year": 1994,
+      "description": "Gerard Gumbau, footballeur espagnol.",
+      "source": "https://fr.wikipedia.org/wiki/Gerard_Gumbau",
       "highlighted": false
     },
     {
-      "year": 1998,
-      "description": "Manu Ríos, acteur espagnol.",
-      "source": "https://fr.wikipedia.org/wiki/Manu_R%C3%ADos",
+      "year": 2001,
+      "description": "Billie Eilish, chanteuse américaine.",
+      "source": "https://fr.wikipedia.org/wiki/Billie_Eilish",
       "highlighted": false
     },
     {
-      "year": 1998,
-      "description": "Martin Ødegaard, footballeur international norvégien.",
-      "source": "https://fr.wikipedia.org/wiki/Martin_%C3%98degaard",
+      "year": 2001,
+      "description": "Jalen Johnson, basketteur américain.",
+      "source": "https://fr.wikipedia.org/wiki/Jalen_Johnson",
       "highlighted": false
     },
     {
-      "year": 2007,
-      "description": "James Mountbatten-Windsor, prince britannique.",
-      "source": "https://fr.wikipedia.org/wiki/James_Mountbatten-Windsor",
+      "year": 2003,
+      "description": "Adama Bal, basketteur français.",
+      "source": "https://fr.wikipedia.org/wiki/Adama_Bal",
       "highlighted": false
     }
   ],
   "deaths": [
     {
-      "year": 693,
-      "description": "Begge d'Andenne épouse d'Anségisel, mère de Pépin de Herstal, fondatrice de l'abbaye d'Andenne, sainte catholique ci-après.",
-      "source": "https://fr.wikipedia.org/wiki/Begge_d'Andenne",
+      "year": 821,
+      "description": "Théodulphe, évêque d'Orléans de 798 à 818, proche collaborateur de Charlemagne (° v. 755).",
+      "source": "https://fr.wikipedia.org/wiki/Th%C3%A9odulf_d'Orl%C3%A9ans",
       "highlighted": false
     },
     {
-      "year": 942,
-      "description": "Guillaume Ier Longue-Épée, duc de Normandie (° vers 905).",
-      "source": "https://fr.wikipedia.org/wiki/Guillaume_Ier_de_Normandie",
+      "year": 1415,
+      "description": "Louis de France, Dauphin du Viennois (° 1397).",
+      "source": "https://fr.wikipedia.org/wiki/Louis_de_Guyenne",
       "highlighted": false
     },
     {
-      "year": 952,
-      "description": "Hugues le Noir, duc de Bourgogne de 923 à 952 (° date inconnue).",
-      "source": "https://fr.wikipedia.org/wiki/Hugues_le_Noir",
+      "year": 1505,
+      "description": "Jean de Hornes, prince-évêque de Liège de 1483 à 1505. (° 1450).",
+      "source": "https://fr.wikipedia.org/wiki/Jean_de_Hornes",
       "highlighted": false
     },
     {
-      "year": 1187,
-      "description": "Grégoire VIII (Alberto di Morra dit), 173e pape, en fonction de 1187 à 1187 (° date inconnue).",
-      "source": "https://fr.wikipedia.org/wiki/Gr%C3%A9goire_VIII",
+      "year": 1679,
+      "description": "Jean-Frédéric, duc de Brunswick-Calenberg (° 1625).",
+      "source": "https://fr.wikipedia.org/wiki/Jean-Fr%C3%A9d%C3%A9ric_de_Brunswick-Calenberg",
       "highlighted": false
     },
     {
-      "year": 1195,
-      "description": "Baudouin V, comte de Hainaut (° vers 1150).",
-      "source": "https://fr.wikipedia.org/wiki/Baudouin_V_de_Hainaut",
+      "year": 1714,
+      "description": "César d'Estrées, cardinal français, évêque de Laon de 1653 à 1681 (° 1628).",
+      "source": "https://fr.wikipedia.org/wiki/C%C3%A9sar_d'Estr%C3%A9es",
       "highlighted": false
     },
     {
-      "year": 1213,
-      "description": "Jean de Matha, religieux français, fondateur de l’Ordre des Trinitaires (° 23 juin 1160).",
-      "source": "https://fr.wikipedia.org/wiki/Jean_de_Matha",
+      "year": 1737,
+      "description": "Antonio Stradivari, luthier italien (° 1644).",
+      "source": "https://fr.wikipedia.org/wiki/Antonio_Stradivari",
       "highlighted": false
     },
     {
-      "year": 1273,
-      "description": "Djalâl ad-Dîn Rûmî, poète et mystique perse (° 30 septembre 1207).",
-      "source": "https://fr.wikipedia.org/wiki/R%C3%BBm%C3%AE",
+      "year": 1818,
+      "description": "Louis-Auguste, prince d'Anhalt-Köthen (° 1802).",
+      "source": "https://fr.wikipedia.org/wiki/Louis-Auguste_d'Anhalt-K%C3%B6then",
       "highlighted": false
     },
     {
-      "year": 1471,
-      "description": "Isabelle de Portugal, duchesse de Bourgogne, mère de Charles le Téméraire (° 21 février 1397).",
-      "source": "https://fr.wikipedia.org/wiki/Isabelle_de_Portugal_(1397-1471)",
+      "year": 1829,
+      "description": "Jean-Baptiste de Lamarck, naturaliste français (° 1744).",
+      "source": "https://fr.wikipedia.org/wiki/Jean-Baptiste_de_Lamarck",
       "highlighted": false
     },
     {
-      "year": 1697,
-      "description": "Éléonore d'Autriche, reine douairière de Pologne, duchesse douairière de Lorraine et de Bar (°1653)",
-      "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9onore_d'Autriche_(1653-1697)",
-      "highlighted": false
-    },
-    {
-      "year": 1741,
-      "description": "William Pole, 4e baronnet, propriétaire britannique et homme politique conservateur (° 1678).",
-      "source": "https://fr.wikipedia.org/wiki/William_Pole_(4e_baronnet)",
-      "highlighted": false
-    },
-    {
-      "year": 1813,
-      "description": "Antoine-Augustin Parmentier, pharmacien militaire français (° 12 août 1737).",
-      "source": "https://fr.wikipedia.org/wiki/Antoine_Parmentier",
-      "highlighted": false
-    },
-    {
-      "year": 1830,
-      "description": "Simón Bolívar, militaire et homme politique vénézuélien président de plusieurs nations actuelles d'Amérique latine hispanophone (° 24 juillet 1783).",
-      "source": "https://fr.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
-      "highlighted": false
-    },
-    {
-      "year": 1833,
-      "description": "Kaspar Hauser, personnalité allemande (° 30 avril ? 1812).",
-      "source": "https://fr.wikipedia.org/wiki/Kaspar_Hauser",
-      "highlighted": false
-    },
-    {
-      "year": 1847,
-      "description": "José de los Santos, matador espagnol (° 10 mars 1806).",
-      "source": "https://fr.wikipedia.org/wiki/Jos%C3%A9_de_los_Santos",
-      "highlighted": false
-    },
-    {
-      "year": 1847,
-      "description": "Marie-Louise d'Autriche, ancienne impératrice des français, veuve de Napoléon Ier (° 12 décembre 1791).",
-      "source": "https://fr.wikipedia.org/wiki/Marie-Louise_d'Autriche",
-      "highlighted": false
-    },
-    {
-      "year": 1860,
-      "description": "Bernardine Eugénie Désirée Clary, reine de Suède et de Norvège, veuve du roi Charles XIV (° 8 novembre 1777).",
-      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sir%C3%A9e_Clary",
-      "highlighted": false
-    },
-    {
-      "year": 1870,
-      "description": "Saverio Mercadante, compositeur italien (° 17 septembre 1795).",
-      "source": "https://fr.wikipedia.org/wiki/Saverio_Mercadante",
+      "year": 1869,
+      "description": "Louis Moreau Gottschalk, pianiste et compositeur américain (° 1829).",
+      "source": "https://fr.wikipedia.org/wiki/Louis_Moreau_Gottschalk",
       "highlighted": false
     },
     {
       "year": 1877,
-      "description": "Louis Jean Baptiste d’Aurelle de Paladines, militaire français (° 9 janvier 1804).",
-      "source": "https://fr.wikipedia.org/wiki/Louis_d'Aurelle_de_Paladines",
+      "description": "Philipp Veit, peintre Prussien (° 1793]",
+      "source": "https://fr.wikipedia.org/wiki/Philipp_Veit",
+      "highlighted": false
+    },
+    {
+      "year": 1879,
+      "description": "Tevita ʻUnga, prince héritier tongien, Premier ministre des Tonga de 1876 à 1879 (° v. 1824).",
+      "source": "https://fr.wikipedia.org/wiki/Tevita_%CA%BBUnga",
+      "highlighted": false
+    },
+    {
+      "year": 1880,
+      "description": "Michel Chasles, mathématicien français (° 1793).",
+      "source": "https://fr.wikipedia.org/wiki/Michel_Chasles",
+      "highlighted": false
+    },
+    {
+      "year": 1882,
+      "description": "Adéodat Dufournel, homme politique français (° 1808).",
+      "source": "https://fr.wikipedia.org/wiki/Ad%C3%A9odat_Dufournel",
       "highlighted": false
     },
     {
       "year": 1886,
-      "description": "Charles Guillemaut, général et homme politique français (° 18 septembre 1809).",
-      "source": "https://fr.wikipedia.org/wiki/Charles_Guillemaut",
+      "description": "Pierre Van Tieghem de Ten Berghe, homme politique belge (° 18 décembre 1804)",
+      "source": "https://fr.wikipedia.org/wiki/Pierre_Van_Tieghem_de_Ten_Berghe",
       "highlighted": false
     },
     {
-      "year": 1886,
-      "description": "Matsudaira Yoritaka, daimyo japonais (° 17 mars 1810).",
-      "source": "https://fr.wikipedia.org/wiki/Matsudaira_Yoritaka",
+      "year": 1892,
+      "description": "Richard Owen, biologiste et paléontologue britannique (° 1804).",
+      "source": "https://fr.wikipedia.org/wiki/Richard_Owen",
       "highlighted": false
     },
     {
-      "year": 1907,
-      "description": "William Thomson (Lord Kelvin), physicien britannique (° 26 juin 1824).",
-      "source": "https://fr.wikipedia.org/wiki/William_Thomson_(Lord_Kelvin)",
+      "year": 1895,
+      "description": "Albert d'Autriche, duc de Teschen issu de la Maison impériale et royale d'Autriche-Hongrie (° 1817).",
+      "source": "https://fr.wikipedia.org/wiki/Albert_de_Teschen_(1817-1895)",
       "highlighted": false
     },
     {
-      "year": 1909,
-      "description": "Léopold II, roi des Belges de 1865 à 1909 (° 9 avril 1835).",
-      "source": "https://fr.wikipedia.org/wiki/L%C3%A9opold_II_(roi_des_Belges)",
+      "year": 1902,
+      "description": "Raoul Charlemagne, homme politique français (° 1821).",
+      "source": "https://fr.wikipedia.org/wiki/Raoul_Charlemagne",
       "highlighted": false
     },
     {
-      "year": 1917,
-      "description": "Elizabeth Garrett Anderson, physicienne et féministe britannique (° 26 juin 1836).",
-      "source": "https://fr.wikipedia.org/wiki/Elizabeth_Garrett_Anderson",
+      "year": 1911,
+      "description": "Luigi Guelpa, syndicaliste, journaliste et homme politique italien.",
+      "source": "https://fr.wikipedia.org/wiki/Luigi_Guelpa",
+      "highlighted": false
+    },
+    {
+      "year": 1913,
+      "description": "Emil Rohde, comédien bavarois (° 1839).",
+      "source": "https://fr.wikipedia.org/wiki/Emil_Rohde",
+      "highlighted": false
+    },
+    {
+      "year": 1922,
+      "description": "Nelly Roussel, militante féministe et anarchiste française (° 1878).",
+      "source": "https://fr.wikipedia.org/wiki/Nelly_Roussel",
       "highlighted": false
     },
     {
       "year": 1926,
-      "description": "Alfred Rossel, chansonnier français (° 6 mars 1841).",
-      "source": "https://fr.wikipedia.org/wiki/Alfred_Rossel",
+      "description": "Anton Docher, missionnaire franciscain français (° 1852).",
+      "source": "https://fr.wikipedia.org/wiki/Anton_Docher",
       "highlighted": false
     },
     {
-      "year": 1942,
-      "description": "Edith Pretty, propriétaire terrienne et philanthrope anglaise (° 1er août 1883).",
-      "source": "https://fr.wikipedia.org/wiki/Edith_Pretty",
+      "year": 1930,
+      "description": "Emmanuela Potocka, salonnière française (° 1852).",
+      "source": "https://fr.wikipedia.org/wiki/Emmanuela_Potocka",
       "highlighted": false
     },
     {
-      "year": 1945,
-      "description": "Julius Jüthner, philologue classique et archéologue autrichien (° 25 juin 1866).",
-      "source": "https://fr.wikipedia.org/wiki/Julius_J%C3%BCthner",
+      "year": 1931,
+      "description": "Louis Billot, cardinal et jésuite français (° 1846).",
+      "source": "https://fr.wikipedia.org/wiki/Louis_Billot",
       "highlighted": false
     },
     {
-      "year": 1946,
-      "description": "Grigori Néouïmine, astronome soviétique (° 3 janvier 1886).",
-      "source": "https://fr.wikipedia.org/wiki/Grigori_N%C3%A9ou%C3%AFmine",
+      "year": 1936,
+      "description": "Andrija Mohorovičić, sismologue croate (° 1857).",
+      "source": "https://fr.wikipedia.org/wiki/Andrija_Mohorovi%C4%8Di%C4%87",
       "highlighted": false
     },
     {
-      "year": 1957,
-      "description": "Dorothy Leigh Sayers, écrivain britannique (° 13 juin 1893).",
-      "source": "https://fr.wikipedia.org/wiki/Dorothy_L._Sayers",
+      "year": 1943,
+      "description": "Jacques Tayar, officier, résistant, compagnon de la Libération (° 1915).",
+      "source": "https://fr.wikipedia.org/wiki/Jacques_Tayar",
+      "highlighted": false
+    },
+    {
+      "year": 1947,
+      "description": "Ernesto Aurini, peintre, photographe, dessinateur et caricaturiste italien (° 1873).",
+      "source": "https://fr.wikipedia.org/wiki/Ernesto_Aurini",
+      "highlighted": false
+    },
+    {
+      "year": 1948,
+      "description": "William Edge, homme politique britannique (° 21 novembre 1880).",
+      "source": "https://fr.wikipedia.org/wiki/William_Edge_(1er_baronnet)",
+      "highlighted": false
+    },
+    {
+      "year": 1955,
+      "description": "Marguerite Deval, actrice française (° 1866).",
+      "source": "https://fr.wikipedia.org/wiki/Marguerite_Deval",
       "highlighted": false
     },
     {
       "year": 1958,
-      "description": "Pierre-Antoine Cousteau, journaliste et polémiste français (° 18 mars 1906).",
-      "source": "https://fr.wikipedia.org/wiki/Pierre-Antoine_Cousteau",
+      "description": "Felipe Maeztu, officier français de la Légion étrangère (° 1905).",
+      "source": "https://fr.wikipedia.org/wiki/Felipe_Maeztu",
       "highlighted": false
     },
     {
-      "year": 1962,
-      "description": "Thomas Mitchell, acteur américain (° 11 juillet 1892).",
-      "source": "https://fr.wikipedia.org/wiki/Thomas_Mitchell",
-      "highlighted": false
-    },
-    {
-      "year": 1964,
-      "description": "Victor Franz Hess, physicien américain d'origine autrichienne, prix Nobel de physique en 1936 (° 24 juin 1883).",
-      "source": "https://fr.wikipedia.org/wiki/Victor_Franz_Hess",
+      "year": 1961,
+      "description": "Olga Capri, actrice italienne (° 1883).",
+      "source": "https://fr.wikipedia.org/wiki/Olga_Capri",
       "highlighted": false
     },
     {
       "year": 1967,
-      "description": "1967 : Harold Holt, Premier ministre australien (° 5 août 1908).",
-      "source": "https://fr.wikipedia.org/wiki/Harold_Holt",
+      "description": "Nicolas Untersteller, peintre français académicien ès beaux-arts (° 1900).",
+      "source": "https://fr.wikipedia.org/wiki/Nicolas_Untersteller",
       "highlighted": false
     },
     {
-      "year": 1967,
-      "description": "Francis Barry Byrne, architecte américain (° 19 décembre 1883).",
-      "source": "https://fr.wikipedia.org/wiki/Barry_Byrne",
+      "year": 1968,
+      "description": "Frantz Adam, psychiatre et photographe français (° 1886).",
+      "source": "https://fr.wikipedia.org/wiki/Frantz_Adam",
       "highlighted": false
     },
     {
-      "year": 1973,
-      "description": "Amleto Cicognani, prélat italien, secrétaire d'État et doyen du Collège des cardinaux (° 24 février 1883).",
-      "source": "https://fr.wikipedia.org/wiki/Amleto_Cicognani",
+      "year": 1970,
+      "description": "Marc Boegner dit « le pasteur Boegner », théologien, homme d'Église, essayiste et académicien français (° 1881).",
+      "source": "https://fr.wikipedia.org/wiki/Marc_Boegner",
       "highlighted": false
     },
     {
-      "year": 1973,
-      "description": "Charles Greeley Abbot, astronome américain (° 31 mai 1872).",
-      "source": "https://fr.wikipedia.org/wiki/Charles_Greeley_Abbot",
+      "year": 1971,
+      "description": "Bobby » Jones, golfeur américain (° 1902).",
+      "source": "https://fr.wikipedia.org/wiki/Bobby_Jones_(golf)",
       "highlighted": false
     },
     {
-      "year": 1978,
-      "description": "Donald Johnson « Don » Ellis, compositeur, trompettiste et chef d’orchestre américain (° 25 juillet 1934).",
-      "source": "https://fr.wikipedia.org/wiki/Don_Ellis",
+      "year": 1971,
+      "description": "Diana Lynn, actrice américaine (° 1926).",
+      "source": "https://fr.wikipedia.org/wiki/Diana_Lynn",
       "highlighted": false
     },
     {
-      "year": 1982,
-      "description": "Efrem Flaks, chanteur soviétique (° 15 janvier 1909).",
-      "source": "https://fr.wikipedia.org/wiki/Efrem_Flaks",
+      "year": 1976,
+      "description": "François Carpentier, architecte français (° 1910).",
+      "source": "https://fr.wikipedia.org/wiki/1910",
       "highlighted": false
     },
     {
-      "year": 1982,
-      "description": "Philipp Jarnach, compositeur allemand (° 26 juillet 1892).",
-      "source": "https://fr.wikipedia.org/wiki/Philipp_Jarnach",
+      "year": 1980,
+      "description": "Alexis Kossyguine, homme politique soviétique, chef du gouvernement de 1964 à 1980 (° 1904).",
+      "source": "https://fr.wikipedia.org/wiki/Alexis_Kossyguine",
       "highlighted": false
     },
     {
-      "year": 1984,
-      "description": "Sonja Ferlov, sculptrice danoise (° 1er novembre 1911).",
-      "source": "https://fr.wikipedia.org/wiki/Sonja_Ferlov",
+      "year": 1980,
+      "description": "Gabrielle Robinne, comédienne française (° 1886).",
+      "source": "https://fr.wikipedia.org/wiki/Gabrielle_Robinne",
       "highlighted": false
     },
     {
-      "year": 1987,
-      "description": "Bernardus Johannes Alfrink, cardinal néerlandais, archevêque d'Utrecht de 1955 à 1975 (° 5 juillet 1900).",
-      "source": "https://fr.wikipedia.org/wiki/Bernardus_Johannes_Alfrink",
+      "year": 1986,
+      "description": "Alain Caron, hockeyeur professionnel québécois (° 1938).",
+      "source": "https://fr.wikipedia.org/wiki/Alain_Caron_(hockey_sur_glace)",
       "highlighted": false
     },
     {
-      "year": 1987,
-      "description": "Marguerite Yourcenar (Cleenewerck de Crayencour dite), femme de lettres franco-belgo-américaine, première femme membre de l'Académie française (° 8 juin 1903).",
-      "source": "https://fr.wikipedia.org/wiki/Marguerite_Yourcenar",
+      "year": 1990,
+      "description": "Anne Revere, actrice américaine (° 1903).",
+      "source": "https://fr.wikipedia.org/wiki/Anne_Revere",
       "highlighted": false
     },
     {
-      "year": 1991,
-      "description": "Joseph Roberts « Joey » Smallwood, homme politique canadien (° 24 décembre 1900).",
-      "source": "https://fr.wikipedia.org/wiki/Joey_Smallwood",
+      "year": 1990,
+      "description": "Paul Tortelier, violoncelliste français (° 1914).",
+      "source": "https://fr.wikipedia.org/wiki/Paul_Tortelier",
       "highlighted": false
     },
     {
-      "year": 1992,
-      "description": "Carver Dana Andrews, acteur américain (° 1er janvier 1909).",
-      "source": "https://fr.wikipedia.org/wiki/Dana_Andrews",
+      "year": 1993,
+      "description": "Steve James, acteur américain (° 1952).",
+      "source": "https://fr.wikipedia.org/wiki/Steve_James_(acteur)",
       "highlighted": false
     },
     {
       "year": 1995,
-      "description": "Olivette Thibault, actrice québécoise (° 13 novembre 1914).",
-      "source": "https://fr.wikipedia.org/wiki/Olivette_Thibault",
+      "description": "Konrad Zuse, ingénieur allemand (° 1910).",
+      "source": "https://fr.wikipedia.org/wiki/Konrad_Zuse",
+      "highlighted": false
+    },
+    {
+      "year": 1996,
+      "description": "Iouli Khariton, physicien russe (° 1904).",
+      "source": "https://fr.wikipedia.org/wiki/Iouli_Khariton",
+      "highlighted": false
+    },
+    {
+      "year": 1996,
+      "description": "Irving Caesar, compositeur, dramaturge, librettiste et lyriciste américain (° 1895).",
+      "source": "https://fr.wikipedia.org/wiki/Irving_Caesar",
       "highlighted": false
     },
     {
       "year": 1997,
-      "description": "Karl Kainberger, footballeur autrichien (° 1er décembre 1912).",
-      "source": "https://fr.wikipedia.org/wiki/Karl_Kainberger",
+      "description": "Chris Farley, acteur américain (° 1964).",
+      "source": "https://fr.wikipedia.org/wiki/Chris_Farley",
       "highlighted": false
     },
     {
       "year": 1997,
-      "description": "Reginald Victor Jones, physicien britannique (° 29 septembre 1911).",
-      "source": "https://fr.wikipedia.org/wiki/Reginald_Victor_Jones",
+      "description": "Michel Quoist, prêtre et écrivain français (° 1921).",
+      "source": "https://fr.wikipedia.org/wiki/Michel_Quoist",
+      "highlighted": false
+    },
+    {
+      "year": 1997,
+      "description": "Rafael Ortega, matador espagnol (° 1921).William Edge, homme politique britannique († 18 décembre 1948).",
+      "source": "https://fr.wikipedia.org/wiki/Rafael_Ortega",
+      "highlighted": false
+    },
+    {
+      "year": 1997,
+      "description": "Uzi Narkiss, militaire israélien (° 1925).",
+      "source": "https://fr.wikipedia.org/wiki/Uzi_Narkiss",
+      "highlighted": false
+    },
+    {
+      "year": 1998,
+      "description": "Abdurajak Abubakar Janjalani, islamiste philippin (° 1963).",
+      "source": "https://fr.wikipedia.org/wiki/Abdurajak_Abubakar_Janjalani",
+      "highlighted": false
+    },
+    {
+      "year": 1998,
+      "description": "Bernard Loriot, peintre français (° 1925).",
+      "source": "https://fr.wikipedia.org/wiki/Bernard_Loriot",
+      "highlighted": false
+    },
+    {
+      "year": 1998,
+      "description": "Lev Demine, cosmonaute russe (° 1926).",
+      "source": "https://fr.wikipedia.org/wiki/Lev_Demine",
       "highlighted": false
     },
     {
       "year": 1999,
-      "description": "Grover Washington, Jr., musicien américain (° 12 décembre 1943).",
-      "source": "https://fr.wikipedia.org/wiki/Grover_Washington%2C_Jr.",
-      "highlighted": false
-    },
-    {
-      "year": 1999,
-      "description": "Paolo Dezza, prélat italien (° 13 décembre 1901).",
-      "source": "https://fr.wikipedia.org/wiki/Paolo_Dezza",
-      "highlighted": false
-    },
-    {
-      "year": 1999,
-      "description": "Rex Allen, acteur et chanteur américain (° 31 décembre 1920).",
-      "source": "https://fr.wikipedia.org/wiki/Rex_Allen",
-      "highlighted": false
-    },
-    {
-      "year": 1999,
-      "description": "Roger Frison-Roche, guide de haute montagne et écrivain français (° 10 février 1906).",
-      "source": "https://fr.wikipedia.org/wiki/Roger_Frison-Roche",
-      "highlighted": false
-    },
-    {
-      "year": 2000,
-      "description": "Gérard Blain, acteur et cinéaste français (° 23 octobre 1930).",
-      "source": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Blain",
+      "description": "Robert Bresson, réalisateur français (° 1901).",
+      "source": "https://fr.wikipedia.org/wiki/Robert_Bresson",
       "highlighted": false
     },
     {
       "year": 2001,
-      "description": "Frédéric de Pasquale, acteur français (° 28 mars 1931).",
-      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_de_Pasquale",
+      "description": "Gilbert Bécaud, chanteur, compositeur et pianiste français (° 1927).",
+      "source": "https://fr.wikipedia.org/wiki/Gilbert_B%C3%A9caud",
+      "highlighted": false
+    },
+    {
+      "year": 2001,
+      "description": "Marcel Mule, saxophoniste français (° 1901).",
+      "source": "https://fr.wikipedia.org/wiki/Marcel_Mule",
+      "highlighted": false
+    },
+    {
+      "year": 2001,
+      "description": "Marcelle Tassencourt, actrice française, directrice de théâtre, veuve de Thierry Maulnier (° 1914).",
+      "source": "https://fr.wikipedia.org/wiki/Marcelle_Tassencourt",
+      "highlighted": false
+    },
+    {
+      "year": 2001,
+      "description": "Tolomouch Okeev, cinéaste soviétique puis kirghize (° 1935).",
+      "source": "https://fr.wikipedia.org/wiki/Tolomouch_Oke%C3%AFev",
+      "highlighted": false
+    },
+    {
+      "year": 2002,
+      "description": "Ray Hnatyshyn, homme politique canadien, gouverneur général du Canada de 1990 à 1995 (° 1934).",
+      "source": "https://fr.wikipedia.org/wiki/Ramon_John_Hnatyshyn",
       "highlighted": false
     },
     {
       "year": 2003,
-      "description": "Ed Devereaux, acteur et réalisateur australien (° 27 août 1925).",
-      "source": "https://fr.wikipedia.org/wiki/Ed_Devereaux",
+      "description": "Charles Berlitz, linguiste et écrivain américain (° 1914).",
+      "source": "https://fr.wikipedia.org/wiki/Charles_Berlitz",
+      "highlighted": false
+    },
+    {
+      "year": 2003,
+      "description": "Otto Graham, joueur de foot U.S. et basketteur américain (° 1921).",
+      "source": "https://fr.wikipedia.org/wiki/Otto_Graham",
+      "highlighted": false
+    },
+    {
+      "year": 2003,
+      "description": "Pierre Daigneault, acteur et écrivain québécois (° 1925).",
+      "source": "https://fr.wikipedia.org/wiki/Pierre_Daignault_(acteur)",
       "highlighted": false
     },
     {
       "year": 2004,
-      "description": "Tom Wesselmann, peintre américain (° 23 février 1931).",
-      "source": "https://fr.wikipedia.org/wiki/Tom_Wesselmann",
+      "description": "Anthony Sampson, écrivain britannique (° 1926).",
+      "source": "https://fr.wikipedia.org/wiki/Anthony_Sampson",
       "highlighted": false
     },
     {
-      "year": 2005,
-      "description": "Jacques Fouroux, joueur puis entraîneur de rugby français (° 24 juillet 1947).",
-      "source": "https://fr.wikipedia.org/wiki/Jacques_Fouroux",
+      "year": 2006,
+      "description": "Bertie Reed, skipper sud-africain (° 1943).",
+      "source": "https://fr.wikipedia.org/wiki/Bertie_Reed",
       "highlighted": false
     },
     {
-      "year": 2005,
-      "description": "Marc Favreau, comédien canadien (° 9 novembre 1929).",
-      "source": "https://fr.wikipedia.org/wiki/Marc_Favreau",
+      "year": 2006,
+      "description": "Joseph Barbera, producteur et réalisateur de dessins animés américain (° 1911).",
+      "source": "https://fr.wikipedia.org/wiki/Joseph_Barbera",
+      "highlighted": false
+    },
+    {
+      "year": 2006,
+      "description": "Maurice Cocagnac, prêtre et théologien français (° 1924).",
+      "source": "https://fr.wikipedia.org/wiki/Maurice_Cocagnac",
+      "highlighted": false
+    },
+    {
+      "year": 2006,
+      "description": "Mavor Moore, acteur, scénariste et producteur canadien (° 1919).",
+      "source": "https://fr.wikipedia.org/wiki/Mavor_Moore",
+      "highlighted": false
+    },
+    {
+      "year": 2006,
+      "description": "Michel Berny, réalisateur et scénariste français (° 1945).",
+      "source": "https://fr.wikipedia.org/wiki/Michel_Berny",
+      "highlighted": false
+    },
+    {
+      "year": 2006,
+      "description": "Salvador Botella, cycliste sur route espagnol (° 1929).",
+      "source": "https://fr.wikipedia.org/wiki/Salvador_Botella",
+      "highlighted": false
+    },
+    {
+      "year": 2006,
+      "description": "Virpi Niemelä, astronome et astrophysicienne argentine (° 1936).",
+      "source": "https://fr.wikipedia.org/wiki/Virpi_Niemel%C3%A4",
+      "highlighted": false
+    },
+    {
+      "year": 2007,
+      "description": "Sadanand Bakre, peintre et sculpteur indien (° 1920).",
+      "source": "https://fr.wikipedia.org/wiki/Sadanand_Bakre",
       "highlighted": false
     },
     {
       "year": 2008,
-      "description": "Dave Smith, joueur de baseball américain",
-      "source": "https://fr.wikipedia.org/wiki/Dave_Smith_(baseball%2C_1955)",
-      "highlighted": false
-    },
-    {
-      "year": 2008,
-      "description": "Francisco Casavella, écrivain espagnol (° 15 octobre 1963).",
-      "source": "https://fr.wikipedia.org/wiki/Francisco_Casavella",
-      "highlighted": false
-    },
-    {
-      "year": 2008,
-      "description": "Sammy Baugh, joueur de foot U.S. américain (° 17 mars 1914).",
-      "source": "https://fr.wikipedia.org/wiki/Sammy_Baugh",
-      "highlighted": false
-    },
-    {
-      "year": 2008,
-      "description": "Turgun Alimatov, musicien ouzbek (° 20 janvier 1922).",
-      "source": "https://fr.wikipedia.org/wiki/Turgun_Alimatov",
+      "description": "W. Mark Felt, agent américain du FBI (° 1913).",
+      "source": "https://fr.wikipedia.org/wiki/Mark_Felt",
       "highlighted": false
     },
     {
       "year": 2009,
-      "description": "Alaina Reed Hall, actrice américaine (° 10 novembre 1946).",
-      "source": "https://fr.wikipedia.org/wiki/Alaina_Reed_Hall",
+      "description": "Jacqueline Laurent, actrice française (° 1918).",
+      "source": "https://fr.wikipedia.org/wiki/Jacqueline_Laurent_(actrice%2C_1918)",
       "highlighted": false
     },
     {
       "year": 2009,
-      "description": "Amine al-Hafez, homme d'État syrien (° 12 novembre 1921).",
-      "source": "https://fr.wikipedia.org/wiki/Amine_al-Hafez",
-      "highlighted": false
-    },
-    {
-      "year": 2009,
-      "description": "Chris Henry, joueur de foot U.S. américain (° 17 mai 1983).",
-      "source": "https://fr.wikipedia.org/wiki/Chris_Henry",
-      "highlighted": false
-    },
-    {
-      "year": 2009,
-      "description": "Dan O'Bannon, réalisateur et scénariste américain (° 30 septembre 1946).",
-      "source": "https://fr.wikipedia.org/wiki/Dan_O'Bannon",
-      "highlighted": false
-    },
-    {
-      "year": 2009,
-      "description": "Jennifer Jones, actrice américaine (° 2 mars 1919).",
-      "source": "https://fr.wikipedia.org/wiki/Jennifer_Jones",
-      "highlighted": false
-    },
-    {
-      "year": 2009,
-      "description": "Juan Romay, footballeur argentin (° ? 1925).",
-      "source": "https://fr.wikipedia.org/wiki/Juan_Romay",
-      "highlighted": false
-    },
-    {
-      "year": 2009,
-      "description": "Michel Leblond, footballeur français (° 10 mai 1932).",
-      "source": "https://fr.wikipedia.org/wiki/Michel_Leblond",
+      "description": "Renée Lebas, chanteuse et productrice de musique française (° 1917).",
+      "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Lebas",
       "highlighted": false
     },
     {
       "year": 2010,
-      "description": "Captain Beefheart, musicien, auteur-compositeur-interprète américain (° 15 janvier 1941).",
-      "source": "https://fr.wikipedia.org/wiki/Captain_Beefheart",
+      "description": "Jacqueline de Romilly, helléniste et deuxième femme académicienne française (° 1913).",
+      "source": "https://fr.wikipedia.org/wiki/Jacqueline_de_Romilly",
       "highlighted": false
     },
     {
       "year": 2010,
-      "description": "François Baboulet, peintre paysagiste français (° 12 avril 1914).",
-      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Baboulet",
+      "description": "Max Jammer, physicien et philosophe israélien (° 1915).",
+      "source": "https://fr.wikipedia.org/wiki/Max_Jammer",
       "highlighted": false
     },
     {
       "year": 2010,
-      "description": "Jacques Moulinier, homme politique français (° 18 avril 1938).",
-      "source": "https://fr.wikipedia.org/wiki/Jacques_Moulinier",
+      "description": "Tassó Kavadía, actrice grecque (° 1921).",
+      "source": "https://fr.wikipedia.org/wiki/Tass%C3%B3_Kavad%C3%ADa",
       "highlighted": false
     },
     {
       "year": 2010,
-      "description": "Nikos Papatakis, réalisateur, scénariste, producteur et directeur artistique français (° 5 juillet 1918).",
-      "source": "https://fr.wikipedia.org/wiki/Nikos_Papatakis",
+      "description": "Tommaso Padoa-Schioppa, homme politique italien (° 1940).",
+      "source": "https://fr.wikipedia.org/wiki/Tommaso_Padoa-Schioppa",
       "highlighted": false
     },
     {
       "year": 2011,
-      "description": "Cesária Évora, chanteuse capverdienne (° 27 août 1941).",
-      "source": "https://fr.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora",
-      "highlighted": false
-    },
-    {
-      "year": 2011,
-      "description": "Kim Jong-il (김정일), homme politique dictateur nord-coréen de 1994 à 2011 (° 16 février 1941 ou 1942).",
-      "source": "https://fr.wikipedia.org/wiki/Kim_Jong-il",
-      "highlighted": false
-    },
-    {
-      "year": 2011,
-      "description": "Ronnie Smith, basketteur américain puis français (° 21 avril 1962).",
-      "source": "https://fr.wikipedia.org/wiki/Ronnie_Smith",
+      "description": "Václav Havel, dramaturge, essayiste, dissident puis homme d'État tchécoslovaque président de la République tchèque (° 1936).",
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A1clav_Havel",
       "highlighted": false
     },
     {
       "year": 2012,
-      "description": "Daniel Inouye, homme politique américain (° 7 septembre 1924).",
-      "source": "https://fr.wikipedia.org/wiki/Daniel_Inouye",
+      "description": "Branko Kralj, footballeur yougoslave puis croate (° 1924).",
+      "source": "https://fr.wikipedia.org/wiki/Branko_Kralj",
       "highlighted": false
     },
     {
       "year": 2012,
-      "description": "Dina Manfredini, supercentenaire italo-américaine, doyenne de l'humanité (° 4 avril 1897).",
-      "source": "https://fr.wikipedia.org/wiki/Dina_Manfredini",
-      "highlighted": false
-    },
-    {
-      "year": 2012,
-      "description": "Frank Pastore, joueur de baseball américain (° 21 août 1957).",
-      "source": "https://fr.wikipedia.org/wiki/Frank_Pastore",
+      "description": "Camil Samson, homme politique québécois (° 1935).",
+      "source": "https://fr.wikipedia.org/wiki/Camil_Samson",
       "highlighted": false
     },
     {
       "year": 2013,
-      "description": "Friedrich « Fred » von Bruemmer, photographe naturaliste et auteur canadien d'origine lettone (° 6 juin 1929).",
-      "source": "https://fr.wikipedia.org/wiki/Fred_Bruemmer",
+      "description": "Jean Thibaudeau, écrivain français (° 1935).",
+      "source": "https://fr.wikipedia.org/wiki/Jean_Thibaudeau",
       "highlighted": false
     },
     {
       "year": 2013,
-      "description": "Geneviève Couteau, artiste peintre, dessinatrice, graveuse et décoratrice de théâtre française (° ? 1924).",
-      "source": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Couteau",
+      "description": "Paul Torday, écrivain et homme d'affaires britannique (° 1946).",
+      "source": "https://fr.wikipedia.org/wiki/Paul_Torday",
       "highlighted": false
     },
     {
       "year": 2013,
-      "description": "Janet Rowley, généticienne américaine (° 5 avril 1925).",
-      "source": "https://fr.wikipedia.org/wiki/Janet_Rowley",
-      "highlighted": false
-    },
-    {
-      "year": 2013,
-      "description": "Ricardo María Carles Gordó, cardinal espagnol, archevêque émérite de Barcelone (° 24 septembre 1926).",
-      "source": "https://fr.wikipedia.org/wiki/Ricardo_Mar%C3%ADa_Carles_Gord%C3%B3",
+      "description": "Ronnie Biggs, criminel anglais impliqué dans l'attaque du train postal Glasgow-Londres) (° 1929).",
+      "source": "https://fr.wikipedia.org/wiki/Ronnie_Biggs",
       "highlighted": false
     },
     {
       "year": 2014,
-      "description": "Clarke Fraser, généticien américain (° 29 mars 1920).",
-      "source": "https://fr.wikipedia.org/wiki/Clarke_Fraser",
+      "description": "Anne Clancier, psychanalyste et femme de lettres française (° 1913).",
+      "source": "https://fr.wikipedia.org/wiki/Anne_Clancier",
       "highlighted": false
     },
     {
       "year": 2014,
-      "description": "Jean-Pierre Seguin, bibliothécaire et historien de l'art français (° 7 mars 1920).",
-      "source": "https://fr.wikipedia.org/wiki/Jean-Pierre_Seguin",
+      "description": "Ante Žanetić, footballeur yougoslave puis croate (° 1936).",
+      "source": "https://fr.wikipedia.org/wiki/Ante_%C5%BDaneti%C4%87",
       "highlighted": false
     },
     {
       "year": 2014,
-      "description": "Maurice Duverger, juriste constitutionnaliste et politologue français (° 5 juin 1917).",
-      "source": "https://fr.wikipedia.org/wiki/Maurice_Duverger",
+      "description": "Bùi Ngọc Tấn, écrivain vietnamien (° 1934).",
+      "source": "https://fr.wikipedia.org/wiki/B%C3%B9i_Ng%E1%BB%8Dc_T%E1%BA%A5n",
       "highlighted": false
     },
     {
       "year": 2014,
-      "description": "Mohamed Bastaoui, acteur marocain (° ? 1954).",
-      "source": "https://fr.wikipedia.org/wiki/Mohamed_Bastaoui",
+      "description": "Claude Frikart, prélat catholique français (° 1922).",
+      "source": "https://fr.wikipedia.org/wiki/Claude_Frikart",
       "highlighted": false
     },
     {
-      "year": 2015,
-      "description": "Jean-Luc Vilmouth, sculpteur français (° 5 mars 1952).",
-      "source": "https://fr.wikipedia.org/wiki/Jean-Luc_Vilmouth",
+      "year": 2014,
+      "description": "Georges Aubert, acteur et doubleur vocal français (° 1917).",
+      "source": "https://fr.wikipedia.org/wiki/Georges_Aubert_(acteur)",
       "highlighted": false
     },
     {
-      "year": 2015,
-      "description": "Joseph Roduit, chanoine suisse, abbé de l'abbaye territoriale de Saint-Maurice d'Agaune (° 17 décembre 1939).",
-      "source": "https://fr.wikipedia.org/wiki/Joseph_Roduit",
+      "year": 2014,
+      "description": "Ingvar Kjellson, acteur suédois (° 1923).",
+      "source": "https://fr.wikipedia.org/wiki/Ingvar_Kjellson",
       "highlighted": false
     },
     {
-      "year": 2015,
-      "description": "Michel Renard, homme politique français (° 24 septembre 1924).",
-      "source": "https://fr.wikipedia.org/wiki/Michel_Renard",
+      "year": 2014,
+      "description": "Larry Henley, chanteur et auteur-compositeur américain (° 1937).",
+      "source": "https://fr.wikipedia.org/wiki/Larry_Henley",
       "highlighted": false
     },
     {
-      "year": 2015,
-      "description": "Osamu Hayaishi, biochimiste japonais (° 8 janvier 1920).",
-      "source": "https://fr.wikipedia.org/wiki/Osamu_Hayaishi",
+      "year": 2014,
+      "description": "Robert Simpson, météorologue américain (° 1912).",
+      "source": "https://fr.wikipedia.org/wiki/Robert_Simpson_(m%C3%A9t%C3%A9orologue)",
       "highlighted": false
     },
     {
-      "year": 2015,
-      "description": "René Saorgin, organiste français (° 31 octobre 1928).",
-      "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Saorgin",
-      "highlighted": false
-    },
-    {
-      "year": 2015,
-      "description": "Serge Devèze, footballeur puis entraîneur français (° 25 septembre 1956).",
-      "source": "https://fr.wikipedia.org/wiki/Serge_Dev%C3%A8ze",
+      "year": 2014,
+      "description": "Virna Lisi, actrice italienne (° 1936).",
+      "source": "https://fr.wikipedia.org/wiki/Virna_Lisi",
       "highlighted": false
     },
     {
       "year": 2016,
-      "description": "Henry J. Heimlich, médecin américain (° 3 février 1920).",
-      "source": "https://fr.wikipedia.org/wiki/Henry_J._Heimlich",
+      "description": "Léo Marjane, chanteuse française devenue centenaire (° 1912).",
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9o_Marjane",
+      "highlighted": false
+    },
+    {
+      "year": 2016,
+      "description": "Zsa Zsa Gábor, actrice américaine (° 1917).",
+      "source": "https://fr.wikipedia.org/wiki/Zsa_Zsa_Gabor",
+      "highlighted": false
+    },
+    {
+      "year": 2017,
+      "description": "Georges Othily, homme politique français (° 1944).",
+      "source": "https://fr.wikipedia.org/wiki/Georges_Othily",
+      "highlighted": false
+    },
+    {
+      "year": 2017,
+      "description": "Jonghyun, chanteur du boy band sud-coréen Shinee (° 1990).",
+      "source": "https://fr.wikipedia.org/wiki/Jonghyun",
       "highlighted": false
     },
     {
       "year": 2018,
-      "description": "Galt MacDermot, pianiste et compositeur d’origine québécoise (° 18 décembre 1928).",
-      "source": "https://fr.wikipedia.org/wiki/Galt_MacDermot",
+      "description": "Kazimierz Kutz, réalisateur, metteur en scène et homme politique polonais (° 16 février 1929).",
+      "source": "https://fr.wikipedia.org/wiki/Kazimierz_Kutz",
       "highlighted": false
     },
     {
       "year": 2018,
-      "description": "Penny Marshall (Carole Penelope Penny Masciarelli dite), actrice, réalisatrice et productrice américaine (° 15 octobre 1943).",
-      "source": "https://fr.wikipedia.org/wiki/Penny_Marshall_(r%C3%A9alisatrice)",
+      "description": "Peter Masterson, acteur et réalisateur américain (° 1934).",
+      "source": "https://fr.wikipedia.org/wiki/Peter_Masterson",
       "highlighted": false
     },
     {
-      "year": 2020,
-      "description": "Jeremy Bulloch, acteur britannique (° 16 février 1945).",
-      "source": "https://fr.wikipedia.org/wiki/Jeremy_Bulloch",
+      "year": 2019,
+      "description": "Abbey Simon, pianiste américain (° 1920).",
+      "source": "https://fr.wikipedia.org/wiki/Abbey_Simon",
       "highlighted": false
     },
     {
-      "year": 2020,
-      "description": "Pierre Buyoya, président du Burundi (° 24 novembre 1949).",
-      "source": "https://fr.wikipedia.org/wiki/Pierre_Buyoya",
+      "year": 2019,
+      "description": "Alain Barrière, chanteur français (° 1935).",
+      "source": "https://fr.wikipedia.org/wiki/Alain_Barri%C3%A8re",
+      "highlighted": false
+    },
+    {
+      "year": 2019,
+      "description": "Arty McGlynn, guitariste traditionnel irlandais (° 1944).",
+      "source": "https://fr.wikipedia.org/wiki/Arty_McGlynn",
+      "highlighted": false
+    },
+    {
+      "year": 2019,
+      "description": "Claudine Auger, actrice française (° 1941).",
+      "source": "https://fr.wikipedia.org/wiki/Claudine_Auger",
+      "highlighted": false
+    },
+    {
+      "year": 2019,
+      "description": "Gueoulah Cohen, femme politique et journaliste israélienne (° 1925).",
+      "source": "https://fr.wikipedia.org/wiki/Gueoulah_Cohen",
+      "highlighted": false
+    },
+    {
+      "year": 2019,
+      "description": "Ibrahim Diarra, joueur de rugby à XV français (° 1983).",
+      "source": "https://fr.wikipedia.org/wiki/Ibrahim_Diarra",
+      "highlighted": false
+    },
+    {
+      "year": 2019,
+      "description": "Jacques Bravo, homme politique français, ancien maire du 9e arrondissement parisien (° 1943).",
+      "source": "https://fr.wikipedia.org/wiki/Jacques_Bravo",
+      "highlighted": false
+    },
+    {
+      "year": 2019,
+      "description": "Kenny Lynch, acteur et compositeur britannique (° 1938).",
+      "source": "https://fr.wikipedia.org/wiki/Kenny_Lynch",
       "highlighted": false
     },
     {
       "year": 2021,
-      "description": "Jean-Gabriel Cohn-Bendit (ou « Gaby Cohn-Bendit »), professeur et militant français (° 14 avril 1936).",
-      "source": "https://fr.wikipedia.org/wiki/Gabriel_Cohn-Bendit",
+      "description": "Tawfik Bahri, acteur tunisien (° 1952).",
+      "source": "https://fr.wikipedia.org/wiki/Tawfik_Bahri",
       "highlighted": false
     },
     {
       "year": 2022,
-      "description": "Mike Hodges, producteur, réalisateur et scénariste britannique de cinéma (° 29 juillet 1932).",
-      "source": "https://fr.wikipedia.org/wiki/Mike_Hodges",
+      "description": "Carol Teichrob, femme politique canadienne (° 27 août 1939).",
+      "source": "https://fr.wikipedia.org/wiki/Carol_Teichrob",
       "highlighted": false
     },
     {
       "year": 2022,
-      "description": "Philippe Tillous-Borde, ingénieur et entrepreneur français (° 17 mai 1946).",
-      "source": "https://fr.wikipedia.org/wiki/Philippe_Tillous-Borde",
+      "description": "Janine Ghobert, femme politique belge (° 24 avril 1931).",
+      "source": "https://fr.wikipedia.org/wiki/Janine_Ghobert",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Janine Quiquandon, éditrice et résistante française (° 16 janvier 1920).",
+      "source": "https://fr.wikipedia.org/wiki/Janine_Quiquandon",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Lando Buzzanca, acteur italien (° 24 août 1935).",
+      "source": "https://fr.wikipedia.org/wiki/Lando_Buzzanca",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Martin Duffy, claviériste britannique (° 18 mai 1967).",
+      "source": "https://fr.wikipedia.org/wiki/Martin_Duffy_(musicien)",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Maurice Briand, homme politique français (° 9 juin 1949).",
+      "source": "https://fr.wikipedia.org/wiki/Maurice_Briand",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Mohamadou Dabo, homme d'affaires camerounais (° ? 1959).",
+      "source": "https://fr.wikipedia.org/wiki/Mohamadou_Dabo",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Terry Hall, chanteur britannique (° 19 mars 1959).",
+      "source": "https://fr.wikipedia.org/wiki/Terry_Hall",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Trevor Fancutt, joueur de tennis sud-africain (° 14 juillet 1934).",
+      "source": "https://fr.wikipedia.org/wiki/Trevor_Fancutt",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Wim Henderickx, compositeur de musique contemporaine belge (° 17 mars 1962).",
+      "source": "https://fr.wikipedia.org/wiki/Wim_Henderickx",
+      "highlighted": false
+    },
+    {
+      "year": 2022,
+      "description": "Xi Xi, écrivaine chinoise de Hong Kong (° 7 octobre 1937).",
+      "source": "https://fr.wikipedia.org/wiki/Xi_Xi",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Amp Fiddler, claviériste, auteur-compositeur-interprète et producteur de disques américain (° 17 mai 1958).",
-      "source": "https://fr.wikipedia.org/wiki/Amp_Fiddler",
+      "description": "Abderrahim Ouakili, footballeur marocain (° 12 décembre 1970).",
+      "source": "https://fr.wikipedia.org/wiki/Abderrahim_Ouakili",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Christian Grobet, personnalité politique suisse (° 26 juillet 1941).",
-      "source": "https://fr.wikipedia.org/wiki/Christian_Grobet",
+      "description": "Arno Mayer, historien américain (° 19 juin 1926).",
+      "source": "https://fr.wikipedia.org/wiki/Arno_Mayer",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Eric Montross, basketteur américain (° 23 septembre 1971).",
-      "source": "https://fr.wikipedia.org/wiki/Eric_Montross",
+      "description": "Bo Larsson, footballeur international suédois (° 5 mai 1944).",
+      "source": "https://fr.wikipedia.org/wiki/Bo_Larsson",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "James McCaffrey, acteur américain (° 27 mars 1958).",
-      "source": "https://fr.wikipedia.org/wiki/James_McCaffrey",
+      "description": "Brian Price, joueur international de rugby à XV (° 30 octobre 1937).",
+      "source": "https://fr.wikipedia.org/wiki/Brian_Price_(rugby_%C3%A0_XV)",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Janusz Filipiak, scientifique, informaticien, entrepreneur, professeur universitaire polonais (° 3 août 1952).",
-      "source": "https://fr.wikipedia.org/wiki/Janusz_Filipiak",
+      "description": "David Maxwell, rameur d'aviron britannique (° 8 avril 1951).",
+      "source": "https://fr.wikipedia.org/wiki/David_Maxwell",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Linda van Dyck, actrice néerlandaise (° 18 mai 1948).",
-      "source": "https://fr.wikipedia.org/wiki/Linda_van_Dyck",
+      "description": "Giovanni Anselmo, sculpteur, artiste conceptuel, illustrateur et dessinateur italien (° 5 août 1934).",
+      "source": "https://fr.wikipedia.org/wiki/Giovanni_Anselmo",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Marie-Andrée Cossette, artiste et universitaire canadienne (° 17 août 1946).",
-      "source": "https://fr.wikipedia.org/wiki/Marie-Andr%C3%A9e_Cossette",
+      "description": "Jaakko Hämeen-Anttila, chercheur et universitaire finlandais (° 26 février 1963).",
+      "source": "https://fr.wikipedia.org/wiki/Jaakko_H%C3%A4meen-Anttila",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Michel Rose, écrivain, essayiste et chanteur français (° 12 février 1948).",
-      "source": "https://fr.wikipedia.org/wiki/Michel_Rose_(%C3%A9crivain)",
+      "description": "Jean-Yves Monnat, biologiste et naturaliste français (° 2 avril 1942).",
+      "source": "https://fr.wikipedia.org/wiki/Jean-Yves_Monnat",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Norma Barzman, écrivaine et scénariste américaine (° 15 septembre 1920).",
-      "source": "https://fr.wikipedia.org/wiki/Norma_Barzman",
+      "description": "John Godfrey, homme politique canadien (° 19 décembre 1942).",
+      "source": "https://fr.wikipedia.org/wiki/John_Godfrey",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Otar Iosseliani, cinéaste géorgien puis français (° 2 février 1934).",
-      "source": "https://fr.wikipedia.org/wiki/Otar_Iosseliani",
+      "description": "Norman Arthur, général britannique (° 6 mars 1931).",
+      "source": "https://fr.wikipedia.org/wiki/Norman_Arthur",
       "highlighted": false
     },
     {
       "year": 2023,
-      "description": "Philippe Martin, économiste français (° 18 janvier 1966).",
-      "source": "https://fr.wikipedia.org/wiki/Philippe_Martin_(%C3%A9conomiste)",
+      "description": "Ronnie Caryl, guitariste britannique (° 10 février 1953).",
+      "source": "https://fr.wikipedia.org/wiki/Ronnie_Caryl",
+      "highlighted": false
+    },
+    {
+      "year": 2023,
+      "description": "Susanna Parigi, chanteuse, autrice et pianiste italienne (° 20 juillet 1961).",
+      "source": "https://fr.wikipedia.org/wiki/Susanna_Parigi",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Aigars Fadejevs, athlète de marches athlétiques letton (° 27 décembre 1975).",
-      "source": "https://fr.wikipedia.org/wiki/Aigars_Fadejevs",
+      "description": "Cosmas Michael Angkur, prélat indonésien (° 4 janvier 1937).",
+      "source": "https://fr.wikipedia.org/wiki/Cosmas_Michael_Angkur",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Enric Bataller i Ruiz, homme politique espagnol (° 30 mai 1965).",
-      "source": "https://fr.wikipedia.org/wiki/Enric_Bataller_i_Ruiz",
+      "description": "Dietmar Constantini, footballeur puis entraîneur autrichien (° 30 mai 1955).",
+      "source": "https://fr.wikipedia.org/wiki/Dietmar_Constantini",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Igor Kirillov, officier russe (° 13 juillet 1970).",
-      "source": "https://fr.wikipedia.org/wiki/Igor_Kirillov_(militaire)",
+      "description": "Fred Lorenzen, pilote de NASCAR américain (° 30 décembre 1934).",
+      "source": "https://fr.wikipedia.org/wiki/Fred_Lorenzen",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Jacques-Louis Binet, médecin hématologue français (° 1er mai 1932).",
-      "source": "https://fr.wikipedia.org/wiki/Jacques-Louis_Binet",
+      "description": "Hermes Phettberg, acteur, artiste, écrivain et animateur de télévision autrichien (° 5 octobre 1952).",
+      "source": "https://fr.wikipedia.org/wiki/Hermes_Phettberg",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Jānis Timma, basketteur letton (° 2 juillet 1992).",
-      "source": "https://fr.wikipedia.org/wiki/J%C4%81nis_Timma",
+      "description": "Jean-Pierre Marchand, géographe français (° 2 juillet 1942).",
+      "source": "https://fr.wikipedia.org/wiki/Jean-Pierre_Marchand_(g%C3%A9ographe)",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Jusèp Amiell Solè, prêtre et écrivain espagnol (° 18 avril 1930).",
-      "source": "https://fr.wikipedia.org/wiki/Jus%C3%A8p_Amiell_Sol%C3%A8",
+      "description": "John Marsden, instituteur et écrivain australien (° 27 décembre 1950).",
+      "source": "https://fr.wikipedia.org/wiki/John_Marsden",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Marcel Marnat, musicologue, journaliste et producteur de radio français (° 6 juillet 1933).",
-      "source": "https://fr.wikipedia.org/wiki/Marcel_Marnat",
+      "description": "Klaus Wolfermann, athlète de lancers du javelot allemand (° 31 mars 1946).",
+      "source": "https://fr.wikipedia.org/wiki/Klaus_Wolfermann",
       "highlighted": false
     },
     {
       "year": 2024,
-      "description": "Marisa Paredes, actrice espagnole (° 3 avril 1946).",
-      "source": "https://fr.wikipedia.org/wiki/Marisa_Paredes",
-      "highlighted": false
-    },
-    {
-      "year": 2024,
-      "description": "Michel del Castillo, écrivain français (° 2 août 1933).",
-      "source": "https://fr.wikipedia.org/wiki/Michel_del_Castillo",
-      "highlighted": false
-    },
-    {
-      "year": 2024,
-      "description": "William Labov, linguiste américain (° 4 décembre 1927).",
-      "source": "https://fr.wikipedia.org/wiki/William_Labov",
+      "description": "Zilia Sánchez, artiste peintre et sculptrice cubaine (° 12 juillet 1928).",
+      "source": "https://fr.wikipedia.org/wiki/Zilia_S%C3%A1nchez",
       "highlighted": false
     }
   ],
   "verification": {
     "policyVersion": 2,
-    "date": "2026-12-17",
-    "lastUpdate": "2026-12-17T09:41:34.087Z",
+    "date": "2026-12-18",
+    "lastUpdate": "2026-12-18T09:28:41.185Z",
     "counts": {
       "total": 3706,
-      "matched": 125,
+      "matched": 126,
       "verified": 14,
       "corrected": 2,
       "retained": 0,
@@ -1834,7 +2302,7 @@
         "isoDate": "1757-06-23",
         "era": "modernes",
         "source": "https://www.wikidata.org/wiki/Q203233",
-        "verifiedAt": "2026-12-17T09:41:34.087Z"
+        "verifiedAt": "2026-12-18T09:28:41.185Z"
       },
       {
         "key": "[\"country-syrie\",\"Accords Sykes-Picot\",\"1916\"]",
@@ -1849,7 +2317,7 @@
         "isoDate": "1916-05-16",
         "era": "contemporain",
         "source": "https://www.wikidata.org/wiki/Q211674",
-        "verifiedAt": "2026-12-17T09:41:34.087Z"
+        "verifiedAt": "2026-12-18T09:28:41.185Z"
       }
     ],
     "unresolved": [
@@ -5143,7 +5611,7 @@
       },
       {
         "key": "[\"country-afrique-du-sud\",\"Soulèvement de Soweto\",\"16 juin 1976\"]",
-        "reason": "no-exact-match"
+        "reason": "uncertain-or-unsourced"
       },
       {
         "key": "[\"country-afrique-du-sud\",\"Libération de Nelson Mandela\",\"11 février 1990\"]",
